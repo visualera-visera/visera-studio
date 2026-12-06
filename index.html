@@ -4,198 +4,442 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="VISÉRA STUDIO — Independent creative design studio. Brand identity, graphic design and digital experiences.">
-<title>VISÉRA STUDIO — Creative Design Studio</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="VISÉRA STUDIO — A global creative design studio. Brand identity, graphic design and digital experiences.">
+<title>VISÉRA STUDIO — Global Creative Design Studio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--white:#fff;--ivory:#f8f7f4;--black:#171717;--gray:#777;--line:#e9e7e2}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+:root{--black:#171717;--white:#fff;--ivory:#f7f6f2;--gray:#777;--line:#e8e6e1;--gold:#a68b65}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:'DM Sans',sans-serif;color:var(--black);background:white}
 a{color:inherit;text-decoration:none}
 button,input,textarea,select{font:inherit}
-header{height:85px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}
+button{cursor:pointer}
+header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:20}
 .logo{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:5px}
-.logo small{display:block;font:9px 'DM Sans';letter-spacing:4px;text-align:center;margin-top:3px}
-nav{display:flex;gap:30px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
-nav a:hover{opacity:.5}
-.menu{display:none;background:none;border:0;font-size:25px}
-.hero{min-height:680px;background:var(--ivory);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:90px 20px}
-.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gray)}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(65px,12vw,150px);font-weight:400;letter-spacing:5px;margin:35px 0 20px}
-.hero p{font-size:13px;line-height:2;color:#666;max-width:430px}
-.button{display:inline-block;margin-top:35px;padding:17px 34px;background:var(--black);color:white;font-size:10px;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--black);transition:.3s;cursor:pointer}
-.button:hover{background:white;color:black}
-section{padding:110px 8%}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
-.number{font-size:10px;letter-spacing:2px;color:#999}
-h2{font-family:'Playfair Display',serif;font-size:clamp(38px,5vw,65px);font-weight:400;margin-top:15px}
-.intro{max-width:480px;font-size:13px;line-height:2;color:var(--gray)}
-.about{background:white}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
-.about-art{height:430px;background:#efede8;display:flex;align-items:center;justify-content:center}
-.about-art span{font-family:'Playfair Display';font-size:70px;letter-spacing:8px;color:#aaa}
-.about-text p{font-size:14px;line-height:2.2;color:#777;margin-top:25px}
+.logo small{display:block;text-align:center;font:9px 'DM Sans';letter-spacing:4px;margin-top:3px}
+nav{display:flex;align-items:center;gap:23px}
+nav a,.lang{font-size:10px;letter-spacing:1.3px;text-transform:uppercase}
+nav a:hover{color:var(--gold)}
+.lang{border:0;background:white;padding:8px}
+.menu{display:none;border:0;background:white;font-size:23px}
+.hero{min-height:690px;background:var(--ivory);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:350px;height:350px;border:1px solid #e5e1d8;border-radius:50%;pointer-events:none}
+.hero:before{left:-210px;top:80px}.hero:after{right:-210px;bottom:30px}
+.eyebrow,.small-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gray)}
+.hero h1{font:400 clamp(70px,14vw,170px) 'Playfair Display';letter-spacing:8px;margin:35px 0 15px}
+.hero p{max-width:500px;color:#777;font-size:13px;line-height:2}
+.button{display:inline-block;background:var(--black);color:white;padding:17px 30px;border:1px solid var(--black);font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.3s}
+.button:hover{background:white;color:var(--black)}
+.button.light{background:transparent;color:var(--black)}
+.button.light:hover{background:var(--black);color:white}
+.hero .button{margin-top:35px}
+.hero-bottom{position:absolute;bottom:25px;font-size:9px;letter-spacing:3px;color:#999}
+section{padding:105px 8%}
+.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px}
+.section-number{font-size:10px;letter-spacing:2px;color:#999}
+h2{font:400 clamp(38px,5vw,65px) 'Playfair Display';margin-top:14px}
+.intro{max-width:450px;font-size:13px;line-height:2;color:var(--gray)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.art{background:#eeece6;min-height:430px;display:flex;justify-content:center;align-items:center;text-align:center}
+.art span{font:70px 'Playfair Display';letter-spacing:8px;color:#aaa}
+.about-copy p{font-size:13px;line-height:2.2;color:#777;margin:22px 0}
+.about-copy .button{margin-top:15px}
 .services{background:var(--ivory)}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.service{background:white;padding:38px 30px;min-height:245px;transition:.3s}
-.service:hover{background:#f5f3ef}
-.service .num{font-size:11px;color:#aaa}
-.service h3{font-family:'Playfair Display';font-size:26px;font-weight:400;margin:35px 0 15px}
-.service p{font-size:12px;line-height:1.9;color:#777}
-.service a{display:inline-block;margin-top:20px;font-size:10px;letter-spacing:2px;text-transform:uppercase;border-bottom:1px solid;padding-bottom:5px}
-.portfolio-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.project{margin-bottom:35px}
-.project-art{height:350px;background:#efede8;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
-.project:nth-child(2) .project-art{background:#e8e6e1}
+.service{background:white;padding:32px;min-height:260px;transition:.3s}
+.service:hover{background:#f4f2ed}
+.service-no{font-size:10px;color:#aaa}
+.service h3{font:26px 'Playfair Display';margin:30px 0 12px}
+.service p{font-size:12px;line-height:1.9;color:#777;min-height:48px}
+.price{display:block;font-size:12px;margin-top:19px;font-weight:600}
+.service button{border:0;border-bottom:1px solid;padding:0 0 5px;background:none;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-top:18px}
+.packages{background:white}
+.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.package{border:1px solid var(--line);padding:35px 28px;position:relative}
+.package.featured{background:var(--ivory);border-color:#c5b69e}
+.package .tag{font-size:9px;letter-spacing:2px;color:var(--gold)}
+.package h3{font:30px 'Playfair Display';margin:18px 0}
+.package p{font-size:12px;color:#777;line-height:1.9;min-height:70px}
+.package ul{list-style:none;margin:25px 0}
+.package li{padding:10px 0;border-bottom:1px solid var(--line);font-size:11px}
+.package .button{margin-top:10px}
+.campaigns{background:var(--ivory)}
+.campaign-box{background:#eae7df;padding:70px 30px;text-align:center}
+.campaign-box h3{font:clamp(35px,5vw,60px) 'Playfair Display';margin:20px}
+.campaign-box p{font-size:12px;color:#666;line-height:2}
+.portfolio-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.project-art{height:340px;background:#efede8;display:flex;align-items:center;justify-content:center;text-align:center}
+.project:nth-child(2) .project-art{background:#e5e2db}
 .project:nth-child(3) .project-art{background:#f1eee9}
-.project:nth-child(4) .project-art{background:#e9e7e3}
-.project-art span{font-family:'Playfair Display';font-size:38px;letter-spacing:3px}
-.project h3{font-size:14px;font-weight:500;margin-top:18px}
+.project:nth-child(4) .project-art{background:#e8e5df}
+.project-art span{font:38px 'Playfair Display';letter-spacing:3px}
+.project h3{font-size:13px;font-weight:500;margin-top:17px}
 .project p{font-size:11px;color:#888;margin-top:7px}
 .clients{background:var(--ivory);text-align:center}
-.client-list{display:flex;justify-content:center;gap:70px;flex-wrap:wrap;margin-top:65px}
-.client-list span{font-family:'Playfair Display';font-size:25px;color:#777}
-.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:35px;margin-top:60px}
-.process-grid div{border-top:1px solid var(--line);padding-top:22px}
-.process-grid small{font-size:10px;color:#999;letter-spacing:2px}
-.process-grid h3{font-family:'Playfair Display';font-size:23px;font-weight:400;margin:20px 0}
-.process-grid p{font-size:12px;color:#777;line-height:1.9}
-.contact{background:#f8f7f4}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
-.contact-info p{font-size:13px;line-height:2;color:#777;margin-top:25px}
-.contact-info h3{font-family:'Playfair Display';font-size:35px;font-weight:400;margin-top:35px}
-form{display:grid;gap:18px}
-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase}
-input,select,textarea{width:100%;padding:16px;border:1px solid #ddd;background:white;outline:none;font-size:12px;margin-top:9px}
+.client-list{display:flex;justify-content:center;align-items:center;gap:65px;flex-wrap:wrap;margin-top:55px}
+.client-list span{font:25px 'Playfair Display';color:#777}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:55px}
+.process-grid>div{border-top:1px solid var(--line);padding-top:22px}
+.process-grid small{font-size:10px;letter-spacing:2px;color:#999}
+.process-grid h3{font:25px 'Playfair Display';margin:20px 0}
+.process-grid p{font-size:12px;line-height:1.9;color:#777}
+.faq{background:var(--ivory)}
+.faq-item{border-bottom:1px solid var(--line);padding:23px 0}
+.faq-question{width:100%;border:0;background:none;display:flex;justify-content:space-between;text-align:left;font:20px 'Playfair Display'}
+.faq-answer{display:none;padding-top:17px;font-size:12px;line-height:2;color:#777;max-width:650px}
+.faq-item.active .faq-answer{display:block}
+.contact{background:white}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px}
+.contact-info p{font-size:13px;line-height:2;color:#777;margin-top:23px}
+.socials{display:flex;gap:22px;margin-top:30px;flex-wrap:wrap}
+.socials a{font-size:11px;border-bottom:1px solid;padding-bottom:5px}
+form{display:grid;gap:16px}
+label{font-size:10px;letter-spacing:1.3px;text-transform:uppercase}
+input,select,textarea{width:100%;padding:15px;border:1px solid #ddd;background:white;margin-top:8px;font-size:12px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#999}
 textarea{min-height:120px;resize:vertical}
-form .button{margin-top:5px;width:max-content}
-.form-note{font-size:11px;color:#888;line-height:1.7}
-footer{background:#171717;color:white;padding:55px 8%;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
-footer .logo{font-size:22px}
+.form-message{font-size:11px;line-height:1.8;color:#777}
+.order-list{margin:15px 0;padding:15px;background:var(--ivory);font-size:12px;line-height:2}
+footer{background:#171717;color:white;padding:55px 8%;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
 footer p{font-size:10px;color:#aaa;letter-spacing:1px}
-footer a{font-size:11px}
-@media(max-width:800px){
-header{height:72px}nav{display:none;position:absolute;top:72px;left:0;width:100%;background:white;padding:25px;flex-direction:column;gap:22px;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}
-section{padding:75px 7%}.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}.service-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.about-art{height:300px}.portfolio-grid{gap:15px}.project-art{height:230px}
+footer .socials{margin:0}
+footer .socials a{color:white}
+.admin-link{font-size:9px;color:#999}
+.admin-page{display:none;min-height:80vh;padding:70px 8%;background:var(--ivory)}
+.admin-box{max-width:500px;margin:auto;background:white;padding:40px;border:1px solid var(--line)}
+.admin-box h2{font-size:38px}
+.admin-box p{font-size:12px;color:#777;line-height:2;margin:15px 0}
+.admin-notice{background:var(--ivory);padding:15px;margin-top:20px;font-size:11px;line-height:1.8;color:#777}
+@media(max-width:950px){nav{gap:12px}nav a{font-size:9px}.service-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){
+header{height:72px}.menu{display:block}nav{display:none;position:absolute;top:72px;left:0;width:100%;padding:25px;background:white;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}
+section{padding:75px 7%}.hero{min-height:580px}.hero h1{font-size:75px;letter-spacing:4px}
+.section-top{display:block}.section-top .intro{margin-top:20px}
+.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}.service-grid,.package-grid{grid-template-columns:1fr}
+.portfolio-grid{grid-template-columns:1fr}.project-art{height:280px}
+.process-grid{grid-template-columns:1fr 1fr}.about-grid .art{min-height:300px}
 }
-@media(max-width:500px){
-.service-grid,.portfolio-grid,.process-grid{grid-template-columns:1fr}.section-head{display:block}.section-head .intro{margin-top:20px}.hero{min-height:570px}.hero h1{font-size:65px}.project-art{height:280px}.client-list{gap:30px}
-}
+@media(max-width:430px){.process-grid{grid-template-columns:1fr}.hero h1{font-size:60px}.client-list{gap:28px}}
 </style>
 </head>
 <body>
+
 <header>
-<a href="#" class="logo">VISÉRA<small>VISUAL ERA</small></a>
+<a href="#home" class="logo">VISÉRA<small>VISUAL ERA</small></a>
 <nav id="nav">
-<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#clients">Clients</a><a href="#contact">Contact</a>
+<a href="#home" data-i="home">Home</a>
+<a href="#about" data-i="about">About</a>
+<a href="#services" data-i="services">Services</a>
+<a href="#packages" data-i="packages">Packages</a>
+<a href="#portfolio" data-i="portfolio">Portfolio</a>
+<a href="#contact" data-i="contact">Contact</a>
+<select class="lang" id="language" aria-label="Language">
+<option value="en">EN</option>
+<option value="az">AZ</option>
+<option value="tr">TR</option>
+</select>
 </nav>
 <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </header>
 
-<main>
+<main id="mainSite">
 <div class="hero" id="home">
-<span class="eyebrow">Independent Creative Design Studio</span>
+<span class="eyebrow" data-i="eyebrow">A GLOBAL CREATIVE DESIGN STUDIO</span>
 <h1>VISÉRA</h1>
-<p>We create meaningful visual identities and digital experiences for brands with a vision.</p>
-<a href="#services" class="button">Explore Our Services</a>
+<p data-i="heroText">Designing the future of brands. Creative thinking. Distinctive identity. Digital experiences.</p>
+<a href="#services" class="button" data-i="explore">EXPLORE OUR SERVICES</a>
+<span class="hero-bottom">VISUAL ERA · EST. 2026</span>
 </div>
 
-<section class="about" id="about">
-<div class="section-head"><div><span class="number">01 / ABOUT US</span><h2>Beyond the ordinary.</h2></div></div>
+<section id="about">
+<div class="section-top">
+<div><span class="section-number">01 / ABOUT</span><h2 data-i="aboutTitle">A vision beyond design.</h2></div>
+<p class="intro" data-i="aboutIntro">We build meaningful visual experiences for brands with ambition.</p>
+</div>
 <div class="about-grid">
-<div class="about-art"><span>V.</span></div>
-<div class="about-text"><span class="eyebrow">Our Philosophy</span><h2>Design with intention.</h2>
-<p>VISÉRA is an independent creative design studio focused on building distinctive visual identities, thoughtful graphic design and refined digital experiences. We believe every brand deserves a visual language that communicates its story with clarity and character.</p>
-<p>From the first idea to the final detail, our approach is guided by creativity, precision and purpose.</p>
-<a href="#contact" class="button">Start a Project</a></div>
+<div class="art"><span>V.</span></div>
+<div class="about-copy">
+<span class="small-label" data-i="philosophy">OUR PHILOSOPHY</span>
+<h2 data-i="designTitle">Design with intention.</h2>
+<p data-i="aboutP1">VISÉRA is an independent global creative design studio focused on brand identity, graphic design and digital experiences.</p>
+<p data-i="aboutP2">We combine strategic thinking with thoughtful visual direction to help brands communicate with clarity, character and distinction.</p>
+<a href="#contact" class="button light" data-i="startProject">START A PROJECT</a>
+</div>
 </div>
 </section>
 
 <section class="services" id="services">
-<div class="section-head"><div><span class="number">02 / WHAT WE DO</span><h2>Our Services.</h2></div><p class="intro">Creative solutions designed to help businesses establish a distinctive and consistent visual presence.</p></div>
-<div class="service-grid">
-<div class="service"><span class="num">01</span><h3>Logo Design</h3><p>Distinctive logo concepts and visual marks that represent your brand.</p><a href="#contact" onclick="chooseService('Logo Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">02</span><h3>Brand Identity</h3><p>A complete visual identity system, including colours, typography and brand guidelines.</p><a href="#contact" onclick="chooseService('Brand Identity')">Select Service ↗</a></div>
-<div class="service"><span class="num">03</span><h3>Business Stationery</h3><p>Business cards, letterheads, envelopes and professional stationery design.</p><a href="#contact" onclick="chooseService('Business Stationery')">Select Service ↗</a></div>
-<div class="service"><span class="num">04</span><h3>Social Media Design</h3><p>Consistent and creative social media visuals, posts and campaign designs.</p><a href="#contact" onclick="chooseService('Social Media Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">05</span><h3>Presentation Design</h3><p>Professional and visually engaging presentations for brands and businesses.</p><a href="#contact" onclick="chooseService('Presentation Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">06</span><h3>Web Design</h3><p>Modern website concepts and digital experiences with thoughtful layouts.</p><a href="#contact" onclick="chooseService('Web Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">07</span><h3>Advertising Design</h3><p>Campaign visuals and promotional materials for your communication needs.</p><a href="#contact" onclick="chooseService('Advertising Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">08</span><h3>Packaging Design</h3><p>Visual packaging concepts that bring your product presentation to life.</p><a href="#contact" onclick="chooseService('Packaging Design')">Select Service ↗</a></div>
-<div class="service"><span class="num">09</span><h3>Custom Projects</h3><p>Have a different creative idea? Tell us about your project.</p><a href="#contact" onclick="chooseService('Custom Project')">Select Service ↗</a></div>
+<div class="section-top">
+<div><span class="section-number">02 / SERVICES</span><h2 data-i="serviceTitle">What we create.</h2></div>
+<p class="intro" data-i="serviceIntro">Creative solutions for businesses, entrepreneurs and ambitious brands around the world.</p>
+</div>
+<div class="service-grid" id="serviceGrid"></div>
+</section>
+
+<section class="packages" id="packages">
+<div class="section-top">
+<div><span class="section-number">03 / PACKAGES</span><h2 data-i="packageTitle">Designed around you.</h2></div>
+<p class="intro" data-i="packageIntro">Choose a creative direction. Every project can be tailored to your needs.</p>
+</div>
+<div class="package-grid" id="packageGrid"></div>
+</section>
+
+<section class="campaigns" id="campaigns">
+<div class="section-top"><div><span class="section-number">04 / CAMPAIGNS</span><h2 data-i="campaignTitle">Special projects.</h2></div></div>
+<div class="campaign-box">
+<span class="small-label">VISÉRA CREATIVE INITIATIVES</span>
+<h3 data-i="campaignHeadline">Your next idea starts here.</h3>
+<p data-i="campaignText">Discover creative opportunities and custom solutions for your brand.</p>
+<a href="#contact" class="button" data-i="inquire">MAKE AN ENQUIRY</a>
 </div>
 </section>
 
 <section id="portfolio">
-<div class="section-head"><div><span class="number">03 / SELECTED WORK</span><h2>Our Portfolio.</h2></div><p class="intro">A selection of creative directions and design concepts. More projects will be added as our studio grows.</p></div>
+<div class="section-top">
+<div><span class="section-number">05 / PORTFOLIO</span><h2 data-i="portfolioTitle">Selected concepts.</h2></div>
+<p class="intro" data-i="portfolioIntro">A growing collection of creative directions and visual concepts from our studio.</p>
+</div>
 <div class="portfolio-grid">
-<div class="project"><div class="project-art"><span>ATELIER<br>01</span></div><h3>Brand Identity Concept</h3><p>Branding · Visual Identity</p></div>
-<div class="project"><div class="project-art"><span>FORM<br>& FUNCTION</span></div><h3>Editorial Design Concept</h3><p>Graphic Design · Editorial</p></div>
-<div class="project"><div class="project-art"><span>OBJECT<br>STUDIO</span></div><h3>Creative Campaign Concept</h3><p>Art Direction · Campaign</p></div>
-<div class="project"><div class="project-art"><span>STUDIO<br>COLLECTIVE</span></div><h3>Digital Design Concept</h3><p>Digital · Creative Direction</p></div>
+<div class="project"><div class="project-art"><span>ATELIER<br>01</span></div><h3>ATELIER — Brand Identity</h3><p>Branding · Visual Identity · Concept</p></div>
+<div class="project"><div class="project-art"><span>FORM<br>& FUNCTION</span></div><h3>FORM — Editorial Concept</h3><p>Graphic Design · Editorial</p></div>
+<div class="project"><div class="project-art"><span>OBJECT<br>STUDIO</span></div><h3>OBJECT — Creative Direction</h3><p>Art Direction · Campaign</p></div>
+<div class="project"><div class="project-art"><span>STUDIO<br>COLLECTIVE</span></div><h3>COLLECTIVE — Digital Concept</h3><p>Digital · Creative Direction</p></div>
 </div>
 </section>
 
 <section class="clients" id="clients">
-<span class="number">04 / OUR CLIENTS</span>
-<h2>Built on collaboration.</h2>
-<p class="intro" style="margin:20px auto 0">Every project begins with a conversation. We look forward to building meaningful creative partnerships.</p>
+<span class="section-number">06 / CLIENTS & COLLABORATION</span>
+<h2 data-i="clientsTitle">Built on collaboration.</h2>
+<p class="intro" style="margin:20px auto" data-i="clientsIntro">We welcome ambitious brands and creative partnerships from around the world.</p>
 <div class="client-list"><span>VISÉRA</span><span>Independent</span><span>Creative</span><span>Collective</span></div>
 </section>
 
 <section>
-<span class="number">05 / OUR APPROACH</span><h2>From idea to identity.</h2>
+<span class="section-number">07 / OUR PROCESS</span>
+<h2 data-i="processTitle">From idea to identity.</h2>
 <div class="process-grid">
-<div><small>STEP 01</small><h3>Discover</h3><p>We learn about your brand, goals and creative direction.</p></div>
-<div><small>STEP 02</small><h3>Concept</h3><p>We develop a clear creative concept for your project.</p></div>
-<div><small>STEP 03</small><h3>Create</h3><p>We bring the selected direction to life through design.</p></div>
-<div><small>STEP 04</small><h3>Deliver</h3><p>We prepare and deliver the agreed final materials.</p></div>
+<div><small>STEP 01</small><h3 data-i="step1">Discover</h3><p data-i="step1p">We understand your brand, goals and vision.</p></div>
+<div><small>STEP 02</small><h3 data-i="step2">Concept</h3><p data-i="step2p">We develop a creative direction for your project.</p></div>
+<div><small>STEP 03</small><h3 data-i="step3">Create</h3><p data-i="step3p">We transform the selected direction into design.</p></div>
+<div><small>STEP 04</small><h3 data-i="step4">Deliver</h3><p data-i="step4p">We prepare and deliver the agreed final work.</p></div>
 </div>
 </section>
 
-<section class="contact" id="contact">
-<div class="section-head"><div><span class="number">06 / GET IN TOUCH</span><h2>Let's create together.</h2></div></div>
+<section class="faq" id="faq">
+<div class="section-top"><div><span class="section-number">08 / FAQ</span><h2 data-i="faqTitle">Good to know.</h2></div></div>
+<div id="faqList"></div>
+</section>
+
+<section id="contact">
+<div class="section-top">
+<div><span class="section-number">09 / CONTACT & ORDER</span><h2 data-i="contactTitle">Let's create together.</h2></div>
+<p class="intro" data-i="contactIntro">Tell us about your vision. We would love to hear about your next project.</p>
+</div>
 <div class="contact-grid">
 <div class="contact-info">
-<span class="eyebrow">Have a project in mind?</span>
-<h3>Tell us your vision.</h3>
-<p>Select a service, share a few details and submit your project request. Our studio will review the information and follow up through the contact details you provide.</p>
-<p><strong>VISÉRA STUDIO</strong><br>Independent Creative Design Studio<br>Available for selected projects.</p>
+<span class="small-label">VISÉRA STUDIO</span>
+<h2 data-i="contactHeadline">Your vision. Our creativity.</h2>
+<p data-i="contactText">For project enquiries, collaborations and creative partnerships, contact our studio through the channels below.</p>
+<p><strong>Email</strong><br><a href="mailto:visualeravsr@gmail.com">visualeravsr@gmail.com</a></p>
+<div class="socials">
+<a href="https://www.instagram.com/the.visera/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+<a href="https://www.tiktok.com/@the.visera" target="_blank" rel="noopener">TIKTOK ↗</a>
+</div>
 </div>
 <form id="orderForm">
-<div><label>Full Name</label><input name="name" required placeholder="Your name"></div>
-<div><label>Email Address</label><input type="email" name="email" required placeholder="Your email address"></div>
-<div><label>Company / Brand</label><input name="company" placeholder="Your brand name"></div>
-<div><label>Select a Service</label>
-<select id="serviceSelect" name="service" required>
-<option value="">Choose a service</option>
-<option>Logo Design</option><option>Brand Identity</option><option>Business Stationery</option><option>Social Media Design</option><option>Presentation Design</option><option>Web Design</option><option>Advertising Design</option><option>Packaging Design</option><option>Custom Project</option>
-</select></div>
-<div><label>Project Details</label><textarea name="details" required placeholder="Tell us about your project, goals and ideas..."></textarea></div>
-<button class="button" type="submit">Submit Project Request ↗</button>
-<p class="form-note" id="formMessage">Your request will be prepared for submission. The online order system will be connected after the database and admin panel are configured.</p>
+<div><label data-i="nameLabel">FULL NAME</label><input name="name" required placeholder="Your full name"></div>
+<div><label>EMAIL ADDRESS</label><input name="email" type="email" required placeholder="name@example.com"></div>
+<div><label data-i="companyLabel">COMPANY / BRAND</label><input name="company" placeholder="Your brand"></div>
+<div><label data-i="countryLabel">COUNTRY</label><input name="country" placeholder="Country"></div>
+<div><label data-i="chooseLabel">SELECT A SERVICE</label><select name="service" id="orderService" required></select></div>
+<div><label data-i="packageLabel">SELECT A PACKAGE</label><select name="package" id="orderPackage"><option value="">No package / Custom</option></select></div>
+<div><label data-i="budgetLabel">PROJECT BUDGET</label><select name="budget"><option value="">Select budget</option><option>Under $100</option><option>$100–$300</option><option>$300–$500</option><option>$500+</option><option>Not decided</option></select></div>
+<div><label data-i="detailsLabel">PROJECT DETAILS</label><textarea name="details" required placeholder="Tell us about your project, goals and ideas..."></textarea></div>
+<div class="order-list" id="orderSummary" data-i="orderSummary">Your selected service and package will appear here.</div>
+<button class="button" type="submit" data-i="submit">SUBMIT PROJECT REQUEST ↗</button>
+<p class="form-message" id="formMessage" data-i="formNotice">The request system requires database activation before real submissions can be received.</p>
 </form>
 </div>
 </section>
 </main>
 
+<section class="admin-page" id="adminPage">
+<div class="admin-box">
+<span class="small-label">VISÉRA / PRIVATE ACCESS</span>
+<h2>Admin Panel</h2>
+<p>Authorized administrator access only.</p>
+<form id="adminForm">
+<div><label>USERNAME</label><input required placeholder="Admin username"></div>
+<div><label>PASSWORD</label><input type="password" required placeholder="Admin password"></div>
+<button class="button" type="submit">SIGN IN</button>
+</form>
+<div class="admin-notice">
+<strong>Admin system setup required.</strong><br>
+This is the visual login interface only. Secure authentication, database, order management, clients, services, packages and settings will be activated through Supabase. This page does not currently authenticate users or store customer orders.
+</div>
+<a href="#home" class="admin-link">← RETURN TO WEBSITE</a>
+</div>
+</section>
+
 <footer>
-<a href="#" class="logo">VISÉRA<small>VISUAL ERA</small></a>
+<a href="#home" class="logo">VISÉRA<small>VISUAL ERA</small></a>
 <p>© 2026 VISÉRA STUDIO. ALL RIGHTS RESERVED.</p>
-<a href="#home">BACK TO TOP ↑</a>
+<div class="socials">
+<a href="https://www.instagram.com/the.visera/" target="_blank" rel="noopener">INSTAGRAM</a>
+<a href="https://www.tiktok.com/@the.visera" target="_blank" rel="noopener">TIKTOK</a>
+<a href="mailto:visualeravsr@gmail.com">EMAIL</a>
+</div>
+<a class="admin-link" href="#admin">PRIVATE ADMIN ↗</a>
 </footer>
 
 <script>
-function chooseService(service){
-document.getElementById('serviceSelect').value=service;
+const services=[
+{en:"Logo Design",az:"Loqo dizaynı",tr:"Logo Tasarımı",price:"40 AZN",desc:"Distinctive logos and visual marks for your brand."},
+{en:"Brand Identity",az:"Brend kimliyi",tr:"Marka Kimliği",price:"150 AZN",desc:"A complete visual identity and brand direction."},
+{en:"Business Stationery",az:"Biznes poliqrafiyası",tr:"Kurumsal Tasarım",price:"25 AZN",desc:"Business cards, letterheads and stationery."},
+{en:"Social Media Design",az:"Sosial media dizaynı",tr:"Sosyal Medya Tasarımı",price:"50 AZN",desc:"Creative social media visuals and content design."},
+{en:"Presentation Design",az:"Təqdimat dizaynı",tr:"Sunum Tasarımı",price:"40 AZN",desc:"Professional and elegant presentations."},
+{en:"Web Design",az:"Veb dizayn",tr:"Web Tasarımı",price:"150 AZN",desc:"Modern website concepts and digital experiences."},
+{en:"Advertising Design",az:"Reklam dizaynı",tr:"Reklam Tasarımı",price:"35 AZN",desc:"Campaigns and promotional visual materials."},
+{en:"Packaging Design",az:"Qablaşdırma dizaynı",tr:"Ambalaj Tasarımı",price:"70 AZN",desc:"Thoughtful visual packaging concepts."},
+{en:"Custom Project",az:"Fərdi layihə",tr:"Özel Proje",price:"Custom quote",desc:"A tailored creative solution for your idea."}
+];
+const packages=[
+{en:"Essential",az:"Essential",tr:"Essential",tag:"01",price:"Custom quote",items:["Logo or core visual design","Selected design deliverables","One creative direction"]},
+{en:"Signature",az:"Signature",tr:"Signature",tag:"02",price:"Custom quote",items:["Expanded visual identity","Multiple design deliverables","Creative direction and refinement"]},
+{en:"Complete",az:"Complete",tr:"Complete",tag:"03",price:"Custom quote",items:["Comprehensive brand experience","Extended design deliverables","Tailored creative collaboration"]}
+];
+const translations={
+en:{
+home:"Home",about:"About",services:"Services",packages:"Packages",portfolio:"Portfolio",contact:"Contact",
+eyebrow:"A GLOBAL CREATIVE DESIGN STUDIO",heroText:"Designing the future of brands. Creative thinking. Distinctive identity. Digital experiences.",explore:"EXPLORE OUR SERVICES",
+aboutTitle:"A vision beyond design.",aboutIntro:"We build meaningful visual experiences for brands with ambition.",philosophy:"OUR PHILOSOPHY",designTitle:"Design with intention.",aboutP1:"VISÉRA is an independent global creative design studio focused on brand identity, graphic design and digital experiences.",aboutP2:"We combine strategic thinking with thoughtful visual direction to help brands communicate with clarity, character and distinction.",startProject:"START A PROJECT",
+serviceTitle:"What we create.",serviceIntro:"Creative solutions for businesses, entrepreneurs and ambitious brands around the world.",
+packageTitle:"Designed around you.",packageIntro:"Choose a creative direction. Every project can be tailored to your needs.",
+campaignTitle:"Special projects.",campaignHeadline:"Your next idea starts here.",campaignText:"Discover creative opportunities and custom solutions for your brand.",inquire:"MAKE AN ENQUIRY",
+portfolioTitle:"Selected concepts.",portfolioIntro:"A growing collection of creative directions and visual concepts from our studio.",
+clientsTitle:"Built on collaboration.",clientsIntro:"We welcome ambitious brands and creative partnerships from around the world.",
+processTitle:"From idea to identity.",step1:"Discover",step1p:"We understand your brand, goals and vision.",step2:"Concept",step2p:"We develop a creative direction for your project.",step3:"Create",step3p:"We transform the selected direction into design.",step4:"Deliver",step4p:"We prepare and deliver the agreed final work.",
+faqTitle:"Good to know.",contactTitle:"Let's create together.",contactIntro:"Tell us about your vision. We would love to hear about your next project.",contactHeadline:"Your vision. Our creativity.",contactText:"For project enquiries, collaborations and creative partnerships, contact our studio through the channels below.",
+nameLabel:"FULL NAME",companyLabel:"COMPANY / BRAND",countryLabel:"COUNTRY",chooseLabel:"SELECT A SERVICE",packageLabel:"SELECT A PACKAGE",budgetLabel:"PROJECT BUDGET",detailsLabel:"PROJECT DETAILS",submit:"SUBMIT PROJECT REQUEST ↗",orderSummary:"Your selected service and package will appear here.",formNotice:"The request system requires database activation before real submissions can be received."
+},
+az:{
+home:"Ana səhifə",about:"Haqqımızda",services:"Xidmətlər",packages:"Paketlər",portfolio:"Portfolio",contact:"Əlaqə",
+eyebrow:"BEYNƏLXALQ KREATİV DİZAYN STUDİYASI",heroText:"Brendlərin gələcəyini dizayn edirik. Kreativ düşüncə. Fərqli kimlik. Rəqəmsal təcrübələr.",explore:"XİDMƏTLƏRİMİZƏ BAX",
+aboutTitle:"Dizayndan daha böyük bir baxış.",aboutIntro:"Ambisiyalı brendlər üçün mənalı vizual təcrübələr yaradırıq.",philosophy:"FƏLSƏFƏMİZ",designTitle:"Məqsədyönlü dizayn.",aboutP1:"VISÉRA brend kimliyi, qrafik dizayn və rəqəmsal təcrübələr üzrə ixtisaslaşan müstəqil beynəlxalq kreativ dizayn studiyasıdır.",aboutP2:"Brendlərin özlərini aydın və fərqli şəkildə ifadə etməsi üçün strateji düşüncəni yaradıcı vizual yanaşma ilə birləşdiririk.",startProject:"LAYİHƏYƏ BAŞLA",
+serviceTitle:"Nələr yaradırıq.",serviceIntro:"Dünyanın müxtəlif yerlərindəki bizneslər və ambisiyalı brendlər üçün kreativ həllər.",
+packageTitle:"Sizə uyğun hazırlanıb.",packageIntro:"Kreativ istiqamət seçin. Hər layihə ehtiyaclarınıza uyğunlaşdırıla bilər.",
+campaignTitle:"Xüsusi layihələr.",campaignHeadline:"Növbəti ideyanız burada başlayır.",campaignText:"Brendiniz üçün kreativ imkanları və fərdi həlləri kəşf edin.",inquire:"MÜRACİƏT ET",
+portfolioTitle:"Seçilmiş konseptlər.",portfolioIntro:"Studiyamızın kreativ istiqamətlərindən və vizual konseptlərindən ibarət inkişaf edən kolleksiya.",
+clientsTitle:"Əməkdaşlıq üzərində qurulub.",clientsIntro:"Dünyanın hər yerindən ambisiyalı brendlər və kreativ əməkdaşlıqlarla işləməyə açığıq.",
+processTitle:"İdeyadan kimliyə.",step1:"Tanıma",step1p:"Brendinizi, məqsədlərinizi və baxışınızı öyrənirik.",step2:"Konsept",step2p:"Layihəniz üçün kreativ istiqamət hazırlayırıq.",step3:"Yaradılış",step3p:"Seçilmiş istiqaməti dizayna çeviririk.",step4:"Təhvil",step4p:"Razılaşdırılmış yekun işi hazırlayıb təqdim edirik.",
+faqTitle:"Tez-tez verilən suallar.",contactTitle:"Birlikdə yaradaq.",contactIntro:"Baxışınız haqqında bizə danışın. Növbəti layihənizi eşitmək istərdik.",contactHeadline:"Sizin baxışınız. Bizim yaradıcılığımız.",contactText:"Layihələr, əməkdaşlıq və kreativ tərəfdaşlıq üçün aşağıdakı kanallarla bizimlə əlaqə saxlayın.",
+nameLabel:"AD SOYAD",companyLabel:"ŞİRKƏT / BREND",countryLabel:"ÖLKƏ",chooseLabel:"XİDMƏT SEÇİN",packageLabel:"PAKET SEÇİN",budgetLabel:"LAYİHƏ BÜDCƏSİ",detailsLabel:"LAYİHƏ HAQQINDA",submit:"SİFARİŞ SORĞUSU GÖNDƏR ↗",orderSummary:"Seçdiyiniz xidmət və paket burada görünəcək.",formNotice:"Real müraciətlərin qəbul edilməsi üçün verilənlər bazası aktivləşdirilməlidir."
+},
+tr:{
+home:"Ana Sayfa",about:"Hakkımızda",services:"Hizmetler",packages:"Paketler",portfolio:"Portfolyo",contact:"İletişim",
+eyebrow:"ULUSLARARASI YARATICI TASARIM STÜDYOSU",heroText:"Markaların geleceğini tasarlıyoruz. Yaratıcı düşünce. Özgün kimlik. Dijital deneyimler.",explore:"HİZMETLERİMİZİ KEŞFEDİN",
+aboutTitle:"Tasarımın ötesinde bir vizyon.",aboutIntro:"Vizyon sahibi markalar için anlamlı görsel deneyimler oluşturuyoruz.",philosophy:"FELSEFEMİZ",designTitle:"Amaçlı tasarım.",aboutP1:"VISÉRA; marka kimliği, grafik tasarım ve dijital deneyimlere odaklanan bağımsız uluslararası bir yaratıcı tasarım stüdyosudur.",aboutP2:"Markaların kendilerini net ve özgün biçimde ifade etmeleri için stratejik düşünceyi yaratıcı görsel yaklaşımla birleştiriyoruz.",startProject:"PROJEYE BAŞLA",
+serviceTitle:"Neler üretiyoruz.",serviceIntro:"Dünyanın dört bir yanındaki işletmeler ve iddialı markalar için yaratıcı çözümler.",
+packageTitle:"Size özel tasarlandı.",packageIntro:"Bir yaratıcı yön seçin. Her proje ihtiyaçlarınıza göre uyarlanabilir.",
+campaignTitle:"Özel projeler.",campaignHeadline:"Bir sonraki fikriniz burada başlıyor.",campaignText:"Markanız için yaratıcı fırsatları ve özel çözümleri keşfedin.",inquire:"TALEP GÖNDER",
+portfolioTitle:"Seçilmiş konseptler.",portfolioIntro:"Stüdyomuzun yaratıcı yönlerinden ve görsel konseptlerinden oluşan büyüyen bir koleksiyon.",
+clientsTitle:"İş birliği üzerine kurulu.",clientsIntro:"Dünyanın her yerinden iddialı markalar ve yaratıcı iş ortaklıklarına açığız.",
+processTitle:"Fikirden kimliğe.",step1:"Keşif",step1p:"Markanızı, hedeflerinizi ve vizyonunuzu anlıyoruz.",step2:"Konsept",step2p:"Projeniz için yaratıcı bir yön geliştiriyoruz.",step3:"Yaratım",step3p:"Seçilen yönü tasarıma dönüştürüyoruz.",step4:"Teslim",step4p:"Onaylanan son çalışmayı hazırlayıp teslim ediyoruz.",
+faqTitle:"Sıkça sorulan sorular.",contactTitle:"Birlikte üretelim.",contactIntro:"Vizyonunuzu bize anlatın. Yeni projenizi duymak isteriz.",contactHeadline:"Sizin vizyonunuz. Bizim yaratıcılığımız.",contactText:"Proje talepleri, iş birlikleri ve yaratıcı ortaklıklar için aşağıdaki kanallardan bize ulaşın.",
+nameLabel:"AD SOYAD",companyLabel:"ŞİRKET / MARKA",countryLabel:"ÜLKE",chooseLabel:"HİZMET SEÇİN",packageLabel:"PAKET SEÇİN",budgetLabel:"PROJE BÜTÇESİ",detailsLabel:"PROJE DETAYLARI",submit:"PROJE TALEBİ GÖNDER ↗",orderSummary:"Seçtiğiniz hizmet ve paket burada görünecektir.",formNotice:"Gerçek başvuruların alınması için veritabanının etkinleştirilmesi gerekir."
 }
-document.getElementById('orderForm').addEventListener('submit',function(e){
-e.preventDefault();
-document.getElementById('formMessage').textContent='Thank you for your interest in VISÉRA STUDIO. The request form is ready, but online submission is not active yet. The secure database and admin panel must be connected first.';
+};
+const faqs={
+en:[["How do I start a project?","Choose a service, complete the project enquiry form and submit your details."],["Are your services available internationally?","Yes. VISÉRA is designed to work with clients and brands internationally."],["How are prices determined?","Displayed prices are initial indicative starting prices. Final quotes depend on the scope and requirements of each project."],["How long does a project take?","Timelines depend on the selected service and project complexity. The details are discussed before work begins."]],
+az:[["Layihəyə necə başlaya bilərəm?","Xidmət seçin, müraciət formasını doldurun və layihə məlumatlarınızı göndərin."],["Xidmətləriniz beynəlxalq müştərilər üçün əlçatandır?","Bəli. VISÉRA beynəlxalq müştərilər və brendlərlə işləmək üçün nəzərdə tutulub."],["Qiymətlər necə müəyyən edilir?","Göstərilən qiymətlər ilkin başlanğıc qiymətləridir. Yekun qiymət layihənin həcminə və tələblərinə əsasən müəyyən edilir."],["Layihə nə qədər vaxt aparır?","Müddət seçilmiş xidmətdən və layihənin mürəkkəbliyindən asılıdır. İşə başlamazdan əvvəl razılaşdırılır."]],
+tr:[["Bir projeye nasıl başlayabilirim?","Bir hizmet seçin, proje talep formunu doldurun ve bilgilerinizi gönderin."],["Hizmetleriniz uluslararası müşterilere açık mı?","Evet. VISÉRA uluslararası müşteriler ve markalarla çalışmak üzere tasarlanmıştır."],["Fiyatlar nasıl belirleniyor?","Gösterilen fiyatlar başlangıç niteliğinde örnek fiyatlardır. Nihai teklif projenin kapsamına göre belirlenir."],["Bir proje ne kadar sürer?","Süre, seçilen hizmete ve projenin kapsamına bağlıdır. Çalışma başlamadan önce kararlaştırılır."]]
+};
+let currentLang="en";
+function renderServices(){
+const grid=document.getElementById("serviceGrid");
+const select=document.getElementById("orderService");
+grid.innerHTML="";select.innerHTML='<option value="">Choose a service</option>';
+services.forEach((s,i)=>{
+const name=s[currentLang];
+grid.innerHTML+=`<article class="service"><span class="service-no">0${i+1}</span><h3>${name}</h3><p>${s.desc}</p><span class="price">${currentLang==="az"?"Başlanğıc qiyməti: ":currentLang==="tr"?"Başlangıç fiyatı: ":"Starting from: "}${s.price}</span><button onclick="selectService('${s.en}')">${currentLang==="az"?"XİDMƏTİ SEÇ":currentLang==="tr"?"HİZMETİ SEÇ":"SELECT SERVICE"} ↗</button></article>`;
+select.innerHTML+=`<option value="${s.en}">${name}</option>`;
 });
+}
+function renderPackages(){
+const grid=document.getElementById("packageGrid");
+const select=document.getElementById("orderPackage");
+grid.innerHTML="";select.innerHTML='<option value="">No package / Custom</option>';
+packages.forEach((p,i)=>{
+const name=p[currentLang];
+const translatedItems=currentLang==="az"?[
+["Loqo və əsas vizual dizayn","Seçilmiş dizayn materialları","Bir kreativ istiqamət"],
+["Genişləndirilmiş vizual kimlik","Bir neçə dizayn materialı","Kreativ istiqamət və təkmilləşdirmə"],
+["Kompleks brend təcrübəsi","Geniş dizayn materialları","Fərdi kreativ əməkdaşlıq"]
+][i]:currentLang==="tr"?[
+["Logo veya temel görsel tasarım","Seçilmiş tasarım materyalleri","Bir yaratıcı yön"],
+["Genişletilmiş görsel kimlik","Birden fazla tasarım materyali","Yaratıcı yön ve geliştirme"],
+["Kapsamlı marka deneyimi","Geniş tasarım materyalleri","Özel yaratıcı iş birliği"]
+][i]:p.items;
+grid.innerHTML+=`<article class="package ${i===1?"featured":""}"><span class="tag">${i===1?"SIGNATURE SELECTION":p.tag}</span><h3>${name}</h3><p>${currentLang==="az"?"Ehtiyaclarınıza uyğun fərdi dizayn paketi.":currentLang==="tr"?"İhtiyaçlarınıza uygun özel tasarım paketi.":"A tailored creative design package for your needs."}</p><ul>${translatedItems.map(x=>`<li>— ${x}</li>`).join("")}</ul><strong>${currentLang==="az"?"Fərdi qiymət":currentLang==="tr"?"Özel teklif":"Custom quote"}</strong><br><br><button class="button light" onclick="selectPackage('${p.en}')">${currentLang==="az"?"PAKETİ SEÇ":currentLang==="tr"?"PAKETİ SEÇ":"SELECT PACKAGE"}</button></article>`;
+select.innerHTML+=`<option value="${p.en}">${name}</option>`;
+});
+}
+function renderFaq(){
+document.getElementById("faqList").innerHTML=faqs[currentLang].map((f,i)=>`<div class="faq-item"><button class="faq-question" onclick="this.parentElement.classList.toggle('active')">${f[0]} <span>+</span></button><p class="faq-answer">${f[1]}</p></div>`).join("");
+}
+function updateLanguage(lang){
+currentLang=lang;document.documentElement.lang=lang;
+document.querySelectorAll("[data-i]").forEach(el=>{
+const key=el.dataset.i;
+if(translations[lang][key])el.textContent=translations[lang][key];
+});
+renderServices();renderPackages();renderFaq();updateSummary();
+}
+function selectService(name){
+document.getElementById("orderService").value=name;
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+updateSummary();
+}
+function selectPackage(name){
+document.getElementById("orderPackage").value=name;
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+updateSummary();
+}
+function updateSummary(){
+const service=document.getElementById("orderService").value;
+const pack=document.getElementById("orderPackage").value;
+const s=services.find(x=>x.en===service);
+const p=packages.find(x=>x.en===pack);
+document.getElementById("orderSummary").textContent=
+(currentLang==="az"?"Seçilmiş xidmət: ":"Selected service: ")+(s?s[currentLang]:"—")+" | "+
+(currentLang==="az"?"Paket: ":currentLang==="tr"?"Paket: ":"Package: ")+(p?p[currentLang]:"Custom");
+}
+document.getElementById("language").addEventListener("change",e=>updateLanguage(e.target.value));
+document.getElementById("orderService").addEventListener("change",updateSummary);
+document.getElementById("orderPackage").addEventListener("change",updateSummary);
+document.getElementById("orderForm").addEventListener("submit",e=>{
+e.preventDefault();
+document.getElementById("formMessage").textContent=
+currentLang==="az"?"Forma hazırdır, lakin müraciətlərin saxlanılması üçün Supabase bağlantısı hələ qurulmayıb.":
+currentLang==="tr"?"Form hazır, ancak taleplerin kaydedilmesi için Supabase bağlantısı henüz kurulmadı.":
+"The form is ready, but Supabase must be connected before customer requests can be stored and received.";
+});
+document.getElementById("adminForm").addEventListener("submit",e=>{
+e.preventDefault();
+alert("Supabase authentication has not been configured yet. Admin login is not active.");
+});
+function showPage(){
+const admin=location.hash==="#admin";
+document.getElementById("mainSite").style.display=admin?"none":"block";
+document.getElementById("adminPage").style.display=admin?"block":"none";
+window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",showPage);
+renderServices();renderPackages();renderFaq();showPage();
 </script>
 </body>
 </html>
-
