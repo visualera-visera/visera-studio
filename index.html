@@ -3,191 +3,195 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>VISÉRA® — Digital Experience</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eeece5">
+<title>VISÉRA — Digital Experience</title>
+<meta name="description" content="VISÉRA Visual Era — Independent international visual creative studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
 <style>
 :root{
---black:#090909;
---white:#f1f0eb;
---lime:#d6ff00;
---gray:#777;
---line:#343434;
---font:'Space Grotesk',sans-serif;
---mono:'DM Mono',monospace;
+--bg:#eeece5;
+--paper:#e5e2d9;
+--ink:#191916;
+--muted:#77756d;
+--line:#c9c6bd;
+--serif:'Playfair Display',serif;
+--sans:'DM Sans',sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--white);font-family:var(--font);overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit}
+button,input,textarea,select{font:inherit}
 button{cursor:pointer}
-::selection{background:var(--lime);color:#000}
-.container{width:91%;max-width:1500px;margin:auto}
-.eyebrow{font:10px var(--mono);letter-spacing:2px;color:var(--lime);text-transform:uppercase}
-header{height:75px;position:sticky;top:0;background:rgba(9,9,9,.94);backdrop-filter:blur(15px);z-index:100;border-bottom:1px solid var(--line)}
-.nav{height:100%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:25px;font-weight:700;letter-spacing:3px}
-.logo span{color:var(--lime)}
-.links{display:flex;gap:25px}
-.links a{font:10px var(--mono);text-transform:uppercase;color:#aaa}
-.links a:hover{color:var(--lime)}
-.nav-right{display:flex;gap:10px}
-select{background:#111;color:var(--white);border:1px solid #444;padding:9px;font:10px var(--mono)}
-.menu{display:none;background:none;border:0;color:white;font-size:25px}
-.hero{min-height:780px;padding:75px 0 50px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero-top{display:flex;justify-content:space-between;align-items:center}
-.hero-center{position:relative;margin:120px 0 80px}
-.hero h1{font-size:clamp(100px,20vw,290px);font-weight:700;letter-spacing:-.12em;line-height:.75;white-space:nowrap}
-.hero h1 span{color:var(--lime)}
-.hero-word{font:italic clamp(35px,7vw,85px) 'Playfair Display',serif;text-align:right;margin-top:30px}
-.hero-bottom{display:flex;justify-content:space-between;align-items:end}
-.hero-bottom p{max-width:390px;font-size:14px;line-height:1.9;color:#aaa}
-.hero-bottom .location{text-align:right;font:10px/2 var(--mono);letter-spacing:2px}
-.circle{
-position:absolute;width:190px;height:190px;border:1px solid var(--lime);
-border-radius:50%;right:12%;top:5%;display:grid;place-items:center;
-animation:spin 18s linear infinite;pointer-events:none;
-}
-.circle span{font:10px var(--mono);color:var(--lime);letter-spacing:3px}
-@keyframes spin{to{transform:rotate(360deg)}}
-.marquee{overflow:hidden;border-bottom:1px solid var(--line);padding:20px 0;background:var(--lime);color:#000}
-.marquee-track{display:flex;white-space:nowrap;animation:move 25s linear infinite;width:max-content}
-.marquee span{font-size:20px;font-weight:700;margin-right:45px;letter-spacing:2px}
-@keyframes move{to{transform:translateX(-50%)}}
-.section{padding:120px 0;border-bottom:1px solid var(--line)}
-.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:65px;gap:20px}
-.section-heading h2{font-size:clamp(55px,10vw,130px);line-height:.85;letter-spacing:-7px}
-.section-heading p{font:10px/2 var(--mono);color:var(--gray);max-width:200px}
-.manifesto{padding:140px 0;background:var(--lime);color:#080808}
-.manifesto h2{font-size:clamp(50px,9vw,125px);line-height:.95;letter-spacing:-7px;max-width:1200px}
-.manifesto p{font:11px var(--mono);letter-spacing:2px;margin-top:45px}
+img{max-width:100%;display:block}
+.container{width:90%;max-width:1400px;margin:auto}
+.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+header{height:83px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(238,236,229,.96);backdrop-filter:blur(12px);z-index:99}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font:30px var(--serif);letter-spacing:5px}
+.logo small{display:block;text-align:center;font:8px var(--sans);letter-spacing:5px}
+.navlinks{display:flex;gap:25px;align-items:center}
+.navlinks a{font-size:10px;letter-spacing:1px;text-transform:uppercase}
+.navlinks a:hover{opacity:.45}
+.navright{display:flex;gap:10px;align-items:center}
+select{background:transparent;border:1px solid var(--line);padding:9px;font-size:10px;color:var(--ink)}
+.menu{display:none;border:0;background:none;font-size:25px}
+.hero{min-height:760px;padding:100px 0 65px;display:flex;flex-direction:column;justify-content:space-between;border-bottom:1px solid var(--line)}
+.hero-top{display:flex;justify-content:space-between}
+.hero-title{font:clamp(85px,17vw,230px)/.82 var(--serif);letter-spacing:-8px;margin:90px 0 35px}
+.hero-title em{font-weight:400}
+.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}
+.hero-description{max-width:440px;font-size:14px;line-height:2;color:var(--muted)}
+.hero-meta{text-align:right;font-size:10px;letter-spacing:2px;line-height:2}
+.scroll{font-size:10px;letter-spacing:3px;margin-top:35px}
+.section{padding:110px 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px;gap:25px}
+.section-title{font:clamp(45px,7vw,95px)/1 var(--serif);font-weight:400;margin-top:15px}
+.section-intro{max-width:350px;color:var(--muted);font-size:12px;line-height:2}
+.manifesto{background:var(--ink);color:var(--bg);padding:110px 0}
+.manifesto h2{font:clamp(43px,8vw,110px)/1.08 var(--serif);font-weight:400;max-width:1100px}
+.manifesto p{font-size:11px;letter-spacing:3px;margin-top:45px;color:#aaa79e}
 .services-list{border-top:1px solid var(--line)}
 .category{border-bottom:1px solid var(--line)}
-.category-header{display:grid;grid-template-columns:65px 1fr 40px;align-items:center;padding:30px 0;cursor:pointer}
-.category-header .number{font:11px var(--mono);color:var(--lime)}
-.category-header h3{font-size:clamp(24px,4vw,48px);font-weight:500;letter-spacing:-2px}
-.category-header .symbol{font-size:30px;color:var(--lime);text-align:right}
-.category-content{display:none;padding:0 0 40px 65px}
-.category.active .category-content{display:block;animation:fade .35s}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.category.active .symbol{transform:rotate(45deg)}
-.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 50px}
-.service{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:17px 0;border-bottom:1px solid var(--line)}
-.service span{font-size:13px}
-.service button{background:none;border:0;color:var(--lime);font:10px var(--mono);white-space:nowrap}
-.student{background:#121212}
-.student-layout{display:grid;grid-template-columns:1fr 1fr;gap:70px}
-.student-title{font-size:clamp(65px,10vw,135px);letter-spacing:-7px;line-height:.85}
-.student-title span{color:var(--lime)}
-.student-text{font-size:14px;line-height:2;color:#aaa;margin:25px 0}
-.student-items{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.student-items span{padding:12px 0;border-bottom:1px solid var(--line);font-size:11px}
+.category-head{padding:28px 0;display:grid;grid-template-columns:70px 1fr 40px;align-items:center;cursor:pointer}
+.category-number{font-size:11px;color:var(--muted)}
+.category-head h3{font:clamp(24px,4vw,44px) var(--serif);font-weight:400}
+.category-head .plus{font-size:25px;text-align:right;transition:.3s}
+.category-content{display:none;padding:0 0 40px 70px}
+.category.active .category-content{display:block;animation:appear .35s ease}
+.category.active .plus{transform:rotate(45deg)}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 45px}
+.service-item{padding:17px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.service-item span{font-size:12px}
+.service-item button{background:none;border:0;font-size:10px;letter-spacing:1px;text-decoration:underline;text-underline-offset:5px;white-space:nowrap}
+.student-section{background:#e2dfd6}
+.student-layout{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.student-title{font:clamp(55px,8vw,100px)/1 var(--serif)}
+.student-copy{font-size:13px;color:var(--muted);line-height:2;margin-top:25px}
+.student-services{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0}
+.student-services span{font-size:11px;border-bottom:1px solid var(--line);padding:12px 0}
 .packages{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.package{padding:27px 20px;min-height:360px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;transition:.3s}
-.package:hover{background:var(--lime);color:#000}
-.package small{font:10px var(--mono)}
-.package h3{font-size:29px;line-height:1;margin:40px 0 20px;letter-spacing:-1px}
-.package p{font-size:12px;line-height:1.9;color:#aaa;flex:1}
-.package:hover p{color:#333}
-.package strong{font:13px var(--mono);margin-top:25px}
-.package button{margin-top:20px;background:none;border:0;border-bottom:1px solid currentColor;padding:10px 0;text-align:left;font:10px var(--mono)}
-.portfolio-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:12px}
-.art{min-height:420px;position:relative;display:flex;justify-content:center;align-items:center;overflow:hidden;text-align:center;padding:20px}
-.art:nth-child(1){background:#c9ff00;color:#000}
-.art:nth-child(2){background:#282828}
-.art:nth-child(3){background:#eeeeea;color:#111}
-.art:nth-child(4){background:#343434}
-.art:nth-child(5){background:#ff593c;color:#111;grid-column:1/3;min-height:350px}
-.art h3{font-size:clamp(40px,7vw,90px);letter-spacing:-5px;line-height:.85}
-.art p{font:10px var(--mono);margin-top:20px;letter-spacing:3px}
-.art small{position:absolute;bottom:20px;left:20px;font:10px var(--mono)}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.step{border-top:1px solid var(--lime);padding-top:20px}
-.step b{font-size:45px;color:var(--lime)}
-.step h3{font-size:25px;margin:25px 0 12px}
-.step p{font-size:12px;line-height:2;color:#888}
-.contact{background:#111}
-.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px}
-.contact-title{font-size:clamp(55px,9vw,120px);line-height:.85;letter-spacing:-6px}
-.contact-title span{color:var(--lime)}
-.contact-info{font:11px/2 var(--mono);color:#888;margin-top:35px}
-.contact-info a{display:block;margin-top:15px;color:var(--white)}
-form{display:grid;gap:20px}
+.package{min-height:330px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 20px;display:flex;flex-direction:column;transition:.3s}
+.package:hover{background:#e4e1d8}
+.package-index{font-size:10px;color:var(--muted);letter-spacing:2px}
+.package h3{font:29px var(--serif);margin:35px 0 20px}
+.package p{font-size:12px;color:var(--muted);line-height:2;flex:1}
+.package-price{font-size:13px;margin-top:25px}
+.package button{background:none;border:0;border-bottom:1px solid var(--ink);padding:12px 0;text-align:left;font-size:10px;letter-spacing:2px;margin-top:20px;width:fit-content}
+.portfolio{display:grid;grid-template-columns:1.2fr .8fr;gap:15px}
+.work{min-height:390px;background:#dcd9d0;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative}
+.work:nth-child(2){background:#e3e0d7}
+.work:nth-child(3){background:#d2cfc6}
+.work:nth-child(4){background:#e5e2da}
+.work:nth-child(5){background:#d9d6cc}
+.work h3{font:clamp(35px,6vw,75px) var(--serif)}
+.work p{font-size:9px;letter-spacing:3px;margin-top:15px}
+.work:nth-child(2),.work:nth-child(4){min-height:280px}
+.work:nth-child(5){grid-column:1/3;min-height:280px}
+.work-label{position:absolute;left:20px;bottom:18px;font-size:9px;letter-spacing:2px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.process-item{border-top:1px solid var(--ink);padding-top:20px}
+.process-item b{font:35px var(--serif)}
+.process-item h3{font:24px var(--serif);margin:20px 0 12px}
+.process-item p{font-size:12px;color:var(--muted);line-height:2}
+.contact-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
+.contact-title{font:clamp(48px,7vw,90px)/1 var(--serif);margin:25px 0}
+.contact-copy{font-size:13px;line-height:2;color:var(--muted)}
+.contact-links{margin-top:35px}
+.contact-links a{display:block;margin:14px 0;font-size:12px}
+form{display:grid;gap:22px}
 .field{display:flex;flex-direction:column;gap:10px}
-.field label{font:10px var(--mono);letter-spacing:2px;color:var(--lime)}
-.field input,.field select,.field textarea{background:transparent;border:0;border-bottom:1px solid #444;padding:14px 0;color:white;outline:none;font-size:13px;border-radius:0}
-.field select option{background:#111}
+.field label{font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.field input,.field textarea,.field select{border:0;border-bottom:1px solid var(--line);padding:13px 0;background:transparent;outline:none;font-size:13px;border-radius:0}
 .field textarea{min-height:100px;resize:vertical}
-.field input:focus,.field textarea:focus{border-color:var(--lime)}
-.check{font-size:11px;color:#aaa;line-height:2}
-.btn{background:var(--lime);color:#000;border:1px solid var(--lime);padding:18px 25px;font:11px var(--mono);letter-spacing:2px;width:fit-content;transition:.3s}
-.btn:hover{background:transparent;color:var(--lime)}
-.note{font-size:10px;line-height:1.8;color:#777}
-.follow{text-align:center;padding:100px 0}
-.follow h2{font-size:clamp(45px,8vw,95px);letter-spacing:-5px;margin:20px}
-.socials{display:flex;justify-content:center;gap:35px;margin-top:35px;flex-wrap:wrap}
-.socials a{font:10px var(--mono);letter-spacing:2px;border-bottom:1px solid var(--lime);padding-bottom:10px}
-footer{padding:30px 0;border-top:1px solid var(--line)}
+.field input:focus,.field textarea:focus{border-color:var(--ink)}
+.field select{width:100%}
+.btn{background:var(--ink);color:var(--bg);border:1px solid var(--ink);padding:17px 28px;font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.3s;width:fit-content}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn-outline{background:transparent;color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--bg)}
+.note{font-size:11px;line-height:1.8;color:var(--muted)}
+.follow{text-align:center;padding:95px 0}
+.follow h2{font:55px var(--serif);margin:20px}
+.socials{display:flex;justify-content:center;gap:35px;flex-wrap:wrap;margin-top:35px}
+.socials a{font-size:10px;letter-spacing:2px;border-bottom:1px solid var(--ink);padding-bottom:8px}
+footer{border-top:1px solid var(--line);padding:35px 0}
 .footer{display:flex;justify-content:space-between;align-items:center;gap:20px}
-.footer strong{font-size:25px;letter-spacing:4px}
-.footer p{font:9px var(--mono);color:#777;letter-spacing:1px}
-.modal{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
+.footer-logo{font:26px var(--serif);letter-spacing:4px}
+.footer p{font-size:9px;color:var(--muted);letter-spacing:1px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
 .modal.open{display:flex}
-.modal-box{background:#151515;border:1px solid var(--lime);padding:40px;width:min(500px,100%);position:relative}
-.modal-box h2{font-size:40px;margin:25px 0}
-.modal-box p{font-size:13px;line-height:2;color:#aaa;margin-bottom:20px}
-.close{position:absolute;right:15px;top:10px;background:none;color:white;border:0;font-size:25px}
-@media(max-width:900px){.links{gap:12px}.links a{font-size:8px}.packages{grid-template-columns:repeat(2,1fr)}}
+.modal-box{background:var(--bg);width:min(550px,100%);padding:40px;position:relative;max-height:90vh;overflow:auto}
+.modal-close{position:absolute;right:20px;top:15px;border:0;background:none;font-size:25px}
+.modal-box h2{font:38px var(--serif);margin:15px 0}
+.modal-box p{font-size:12px;line-height:2;color:var(--muted);margin-bottom:20px}
+#orderStatus{font-size:12px;line-height:1.8}
+@media(max-width:900px){
+.navlinks{gap:13px}
+.navlinks a{font-size:9px}
+.packages{grid-template-columns:repeat(2,1fr)}
+}
 @media(max-width:650px){
-header{height:68px}.logo{font-size:22px}.menu{display:block}
-.links{display:none;position:absolute;top:67px;left:0;background:#090909;width:100%;padding:30px;flex-direction:column;border-bottom:1px solid #444}
-.links.open{display:flex}
-.hero{min-height:650px;padding-top:50px}
-.hero-center{margin:130px 0}
-.hero h1{font-size:23vw}
-.circle{width:100px;height:100px;right:10%;top:-25%}
-.hero-bottom{display:block}.hero-bottom .location{text-align:left;margin-top:25px}
-.section{padding:80px 0}
-.section-heading{display:block}.section-heading p{margin-top:25px}
-.section-heading h2{letter-spacing:-4px}
-.manifesto{padding:90px 0}.manifesto h2{letter-spacing:-3px}
-.category-header{grid-template-columns:40px 1fr 25px}
+header{height:72px}
+.logo{font-size:25px}
+.menu{display:block}
+.navlinks{display:none;position:absolute;top:71px;left:0;width:100%;background:var(--bg);padding:28px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+.navlinks.open{display:flex}
+.hero{min-height:650px;padding-top:80px}
+.hero-title{letter-spacing:-4px;margin:100px 0 35px}
+.hero-top{font-size:9px}
+.hero-bottom{display:block}
+.hero-meta{text-align:left;margin-top:30px}
+.section{padding:75px 0}
+.section-head{display:block}
+.section-intro{margin-top:20px}
+.category-head{grid-template-columns:40px 1fr 30px}
 .category-content{padding-left:40px}
 .service-grid{grid-template-columns:1fr}
 .student-layout,.contact-layout{grid-template-columns:1fr;gap:40px}
 .packages{grid-template-columns:1fr 1fr}
-.package{padding:20px 13px;min-height:320px}
-.package h3{font-size:22px}
-.portfolio-grid{grid-template-columns:1fr 1fr}
-.art{min-height:220px}
-.art:nth-child(5){grid-column:1/3}
+.package{padding:20px 13px;min-height:300px}
+.package h3{font-size:23px}
+.portfolio{grid-template-columns:1fr 1fr}
+.work{min-height:230px}
+.work:nth-child(2),.work:nth-child(4){min-height:190px}
 .process{grid-template-columns:1fr 1fr}
 .footer{flex-direction:column;text-align:center}
 }
-@media(max-width:390px){.packages{grid-template-columns:1fr}}
+@media(max-width:390px){.packages{grid-template-columns:1fr}.hero-title{font-size:75px}}
 </style>
 </head>
+
 <body>
 
 <header>
 <div class="container nav">
-<a href="#home" class="logo">VISÉRA<span>®</span></a>
-<nav class="links" id="links">
-<a href="#home">Index</a>
+<a class="logo" href="#home">VISÉRA<small>VISUAL ERA</small></a>
+<nav class="navlinks" id="navlinks">
+<a href="#home">Home</a>
 <a href="#services">Services</a>
 <a href="#student">Students</a>
 <a href="#packages">Packages</a>
-<a href="#portfolio">Archive</a>
+<a href="#portfolio">Portfolio</a>
 <a href="#contact">Contact</a>
 </nav>
-<div class="nav-right">
-<select id="language"><option value="en">EN</option><option value="az">AZ</option><option value="tr">TR</option></select>
-<select id="currency"><option value="USD">USD</option><option value="AZN">AZN</option></select>
+<div class="navright">
+<select id="lang" aria-label="Language">
+<option value="en">EN</option>
+<option value="az">AZ</option>
+<option value="tr">TR</option>
+</select>
+<select id="currency" aria-label="Currency">
+<option value="USD">USD</option>
+<option value="AZN">AZN</option>
+</select>
 </div>
-<button class="menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+<button class="menu" onclick="toggleMenu()" aria-label="Menu">☰</button>
 </div>
 </header>
 
@@ -198,63 +202,53 @@ header{height:68px}.logo{font-size:22px}.menu{display:block}
 <span class="eyebrow">VISÉRA VISUAL ERA · 2026</span>
 <span class="eyebrow">INDEPENDENT CREATIVE STUDIO</span>
 </div>
-<div class="hero-center">
-<div class="circle"><span>VISUAL ERA · 2026 ·</span></div>
-<h1>VISÉRA<span>®</span></h1>
-<div class="hero-word">We create what brands become.</div>
-</div>
+<h1 class="hero-title">WE CREATE<br><em>WHAT BRANDS</em><br>BECOME.</h1>
 <div class="hero-bottom">
-<p>An independent creative studio shaping visual identities, digital experiences and creative communication.</p>
-<div class="location">BAKU · WORLDWIDE<br>SCROLL TO EXPLORE ↓</div>
+<p class="hero-description">An independent creative studio shaping visual identities, digital experiences and creative communication.</p>
+<div class="hero-meta">BAKU · WORLDWIDE<br>SCROLL TO EXPLORE ↓</div>
 </div>
 </div>
 </section>
 
-<div class="marquee"><div class="marquee-track">
-<span>VISUAL THINKING ✳ CREATIVE DIRECTION ✳ DIGITAL EXPERIENCE ✳</span>
-<span>VISUAL THINKING ✳ CREATIVE DIRECTION ✳ DIGITAL EXPERIENCE ✳</span>
-<span>VISUAL THINKING ✳ CREATIVE DIRECTION ✳ DIGITAL EXPERIENCE ✳</span>
-</div></div>
-
 <section class="manifesto">
 <div class="container">
-<div class="eyebrow" style="color:#000">THE VISÉRA MANIFESTO / 001</div>
-<h2>WE DON'T FOLLOW VISUAL CULTURE. WE SHAPE WHAT COMES NEXT.</h2>
-<p>IDEAS INTO IDENTITIES. VISIONS INTO EXPERIENCES.</p>
+<div class="eyebrow">THE VISÉRA PHILOSOPHY</div>
+<h2>Design is not only what people see. It is what brands become.</h2>
+<p>STRATEGY · PERCEPTION · VISUAL LANGUAGE · EXPERIENCE</p>
 </div>
 </section>
 
 <section class="section" id="services">
 <div class="container">
-<div class="section-heading">
-<div><div class="eyebrow">01 / CREATIVE DISCIPLINES</div><h2>SERVICES<span style="color:var(--lime)">.</span></h2></div>
-<p>EIGHT DISCIPLINES.<br>INFINITE VISUAL POSSIBILITIES.</p>
+<div class="section-head">
+<div><div class="eyebrow">01 — OUR EXPERTISE</div><h2 class="section-title">Services<span>.</span></h2></div>
+<p class="section-intro">Eight creative disciplines. Distinct visual worlds. One coherent creative vision.</p>
 </div>
 <div class="services-list" id="serviceList"></div>
 </div>
 </section>
 
-<section class="section student" id="student">
+<section class="section student-section" id="student">
 <div class="container student-layout">
 <div>
-<div class="eyebrow">02 / STUDENT PRIVILEGE</div>
-<h2 class="student-title">FUTURE<br>IS <span>VISUAL.</span></h2>
-<p class="student-text">A creative opportunity for students, emerging creatives and the next generation of entrepreneurs. Individual requests receive special project pricing.</p>
-<button class="btn" onclick="order('Student Privilege')">APPLY NOW ↗</button>
+<div class="eyebrow">02 — STUDENT PRIVILEGE</div>
+<h2 class="student-title">The next<br>generation<br>of ideas.</h2>
+<p class="student-copy">Special creative opportunities for students, emerging creatives and young entrepreneurs. Apply individually to receive a tailored project quote.</p>
+<button class="btn btn-outline" onclick="openOrder('Student Privilege')">APPLY FOR STUDENT PRIVILEGE ↗</button>
 </div>
 <div>
-<div class="eyebrow">STUDENT SERVICES / 012</div>
-<div class="student-items" id="studentItems"></div>
-<p class="note" style="margin-top:25px">Student status confirmation may be requested. Special pricing is subject to project scope.</p>
+<div class="eyebrow">STUDENT SERVICES</div>
+<div class="student-services" id="studentServices"></div>
+<p class="note">Student status confirmation may be requested. Special prices depend on the project scope and approval.</p>
 </div>
 </div>
 </section>
 
 <section class="section" id="packages">
 <div class="container">
-<div class="section-heading">
-<div><div class="eyebrow">03 / SELECTED EXPERIENCES</div><h2>PACKAGES<span style="color:var(--lime)">.</span></h2></div>
-<p>FOUR CREATIVE EXPERIENCES.<br>ONE DISTINCTIVE APPROACH.</p>
+<div class="section-head">
+<div><div class="eyebrow">03 — CURATED EXPERIENCES</div><h2 class="section-title">Packages<span>.</span></h2></div>
+<p class="section-intro">Four carefully structured creative experiences for different brand needs.</p>
 </div>
 <div class="packages" id="packageGrid"></div>
 </div>
@@ -262,68 +256,103 @@ header{height:68px}.logo{font-size:22px}.menu{display:block}
 
 <section class="section" id="portfolio">
 <div class="container">
-<div class="section-heading">
-<div><div class="eyebrow">04 / VISUAL ARCHIVE</div><h2>SELECTED<br>WORLDS.</h2></div>
-<p>VISUAL EXPERIMENTS.<br>CREATIVE PERSPECTIVES.</p>
+<div class="section-head">
+<div><div class="eyebrow">04 — VISUAL EXPLORATIONS</div><h2 class="section-title">Selected<br>Perspectives.</h2></div>
+<p class="section-intro">An evolving visual archive of creative directions, concepts and design explorations.</p>
 </div>
-<div class="portfolio-grid">
-<div class="art"><div><h3>FORME<br>01</h3><p>IDENTITY SYSTEM</p></div><small>VISUAL STUDY / 001</small></div>
-<div class="art"><div><h3>ÉDITION</h3><p>EDITORIAL CULTURE</p></div><small>VISUAL STUDY / 002</small></div>
-<div class="art"><div><h3>OBJECT</h3><p>PRODUCT VISUALS</p></div><small>VISUAL STUDY / 003</small></div>
-<div class="art"><div><h3>ARCHIVE</h3><p>DIGITAL EXPERIENCE</p></div><small>VISUAL STUDY / 004</small></div>
-<div class="art"><div><h3>THE ART OF<br>PERCEPTION.</h3><p>CREATIVE CAMPAIGN</p></div><small>VISUAL STUDY / 005</small></div>
+<div class="portfolio">
+<div class="work"><div><h3>FORME</h3><p>BRAND IDENTITY</p></div><span class="work-label">01 / IDENTITY</span></div>
+<div class="work"><div><h3>ÉDITION</h3><p>EDITORIAL DESIGN</p></div><span class="work-label">02 / EDITORIAL</span></div>
+<div class="work"><div><h3>OBJECT</h3><p>PRODUCT VISUALS</p></div><span class="work-label">03 / VISUALS</span></div>
+<div class="work"><div><h3>ARCHIVE</h3><p>DIGITAL EXPERIENCE</p></div><span class="work-label">04 / DIGITAL</span></div>
+<div class="work"><div><h3>THE ART OF PERCEPTION</h3><p>CREATIVE CAMPAIGN</p></div><span class="work-label">05 / CAMPAIGN</span></div>
 </div>
-<p class="note" style="margin-top:20px">Conceptual visual studies. Client projects can be added to this archive as they are completed.</p>
+<p class="note" style="margin-top:20px">Conceptual presentation visuals. Client work can be added to the portfolio as projects are completed.</p>
 </div>
 </section>
 
 <section class="section">
 <div class="container">
-<div class="section-heading">
-<div><div class="eyebrow">05 / OUR METHOD</div><h2>THE<br>PROCESS.</h2></div>
+<div class="section-head">
+<div><div class="eyebrow">05 — OUR METHOD</div><h2 class="section-title">From idea<br>to identity.</h2></div>
 </div>
 <div class="process">
-<div class="step"><b>01</b><h3>DISCOVER</h3><p>Understanding your vision, brand and objectives.</p></div>
-<div class="step"><b>02</b><h3>DEFINE</h3><p>Creating a strategic visual direction.</p></div>
-<div class="step"><b>03</b><h3>CREATE</h3><p>Transforming concepts into visual experiences.</p></div>
-<div class="step"><b>04</b><h3>DELIVER</h3><p>Presenting and delivering final digital designs.</p></div>
+<div class="process-item"><b>01</b><h3>Discover</h3><p>We understand your vision, audience, needs and objectives.</p></div>
+<div class="process-item"><b>02</b><h3>Define</h3><p>We develop a creative direction and strategic visual concept.</p></div>
+<div class="process-item"><b>03</b><h3>Create</h3><p>We transform the concept into a distinctive visual solution.</p></div>
+<div class="process-item"><b>04</b><h3>Deliver</h3><p>We present and deliver the final approved digital design work.</p></div>
 </div>
 </div>
 </section>
 
-<section class="section contact" id="contact">
+<section class="section" id="contact">
 <div class="container contact-layout">
 <div>
-<div class="eyebrow">06 / PROJECT INQUIRY</div>
-<h2 class="contact-title">LET'S<br>MAKE<br><span>IMPACT.</span></h2>
-<div class="contact-info">
-EVERY PROJECT STARTS WITH AN IDEA.<br>
-TELL US YOURS.
+<div class="eyebrow">06 — START A PROJECT</div>
+<h2 class="contact-title">Your vision.<br>Our direction.</h2>
+<p class="contact-copy">Every remarkable project starts with an idea. Tell us what you have in mind. Select a service and share your project requirements.</p>
+<div class="contact-links">
 <a href="mailto:visualeravsr@gmail.com">visualeravsr@gmail.com ↗</a>
-<a href="https://www.instagram.com/the.visera?bqrl=MXE0bm16aHdkbWR4Mw%3D%3D&utm_source=qr" target="_blank">INSTAGRAM ↗</a>
-<a href="https://www.tiktok.com/@the.visera" target="_blank">TIKTOK ↗</a>
+<a href="https://www.instagram.com/the.visera?bqrl=MXE0bm16aHdkbWR4Mw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+<a href="https://www.tiktok.com/@the.visera" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
 </div>
 </div>
 <div>
-<form action="https://formspree.io/f/xkjbjlar" method="POST" enctype="multipart/form-data">
+<form action="https://formspree.io/f/xkjbjlar" method="POST" enctype="multipart/form-data" id="orderForm">
 <input type="hidden" name="_subject" value="New VISÉRA Project Inquiry">
-<div class="field"><label>01 / FULL NAME *</label><input name="Full Name" required placeholder="Your name"></div>
-<div class="field"><label>02 / EMAIL ADDRESS *</label><input type="email" name="email" required placeholder="Email address"></div>
-<div class="field"><label>03 / PHONE NUMBER</label><input type="tel" name="Phone Number" placeholder="+994"></div>
-<div class="field"><label>04 / COUNTRY</label><input name="Country" placeholder="Country"></div>
-<div class="field"><label>05 / SELECTED SERVICE *</label>
-<select name="Selected Service" id="serviceSelect" required><option value="">Choose service</option></select>
+<input type="text" name="_gotcha" style="display:none">
+
+<div class="field"><label>01 — Full Name *</label><input name="Full Name" required placeholder="Your full name"></div>
+<div class="field"><label>02 — Email Address *</label><input type="email" name="email" required placeholder="name@example.com"></div>
+<div class="field"><label>03 — Phone Number</label><input type="tel" name="Phone Number" placeholder="+994"></div>
+<div class="field"><label>04 — Country</label><input name="Country" placeholder="Country"></div>
+
+<div class="field">
+<label>05 — Selected Service *</label>
+<select name="Selected Service" id="selectedService" required>
+<option value="">Choose a service</option>
+</select>
 </div>
-<div class="field"><label>06 / SELECTED PACKAGE</label>
-<select name="Selected Package" id="packageSelect"><option value="">No package selected</option><option>Brand Essentials</option><option>Social Presence</option><option>Digital Identity</option><option>Creative Campaign</option></select>
+
+<div class="field">
+<label>06 — Selected Package</label>
+<select name="Selected Package" id="selectedPackage">
+<option value="">No package selected</option>
+<option>Brand Essentials</option>
+<option>Social Presence</option>
+<option>Digital Identity</option>
+<option>Creative Campaign</option>
+</select>
 </div>
-<div class="field"><label>07 / BUDGET RANGE</label>
-<select name="Budget Range"><option value="">Select budget</option><option>Under $100</option><option>$100–$300</option><option>$300–$500</option><option>$500–$1,000</option><option>$1,000+</option><option>To be discussed</option></select>
+
+<div class="field">
+<label>07 — Budget Range</label>
+<select name="Budget Range">
+<option value="">Choose your budget</option>
+<option>Under $100</option>
+<option>$100–$300</option>
+<option>$300–$500</option>
+<option>$500–$1,000</option>
+<option>$1,000+</option>
+<option>To be discussed</option>
+</select>
 </div>
-<div class="field"><label>08 / PROJECT DESCRIPTION *</label><textarea name="Project Description" required placeholder="Describe your idea..."></textarea></div>
-<div class="field"><label>09 / REFERENCE FILES</label><input type="file" name="Reference Files" accept=".jpg,.jpeg,.png,.pdf,.webp" multiple><p class="note">Attachments require a compatible Formspree plan. You can also provide reference links above.</p></div>
-<label class="check"><input type="checkbox" name="Consent" value="Accepted" required> I agree to be contacted regarding this inquiry.</label>
-<button class="btn" type="submit">SUBMIT PROJECT ↗</button>
+
+<div class="field">
+<label>08 — Project Description *</label>
+<textarea name="Project Description" required placeholder="Describe your vision, project and expectations..."></textarea>
+</div>
+
+<div class="field">
+<label>09 — Reference Files</label>
+<input type="file" name="Reference Files" accept=".jpg,.jpeg,.png,.pdf,.webp" multiple>
+<p class="note">File uploads require a Formspree plan that supports attachments. If unavailable, send reference links in the project description.</p>
+</div>
+
+<label class="note"><input type="checkbox" name="Contact Consent" value="Accepted" required> I agree to be contacted about this project.</label>
+
+<button class="btn" type="submit">SEND PROJECT REQUEST ↗</button>
+<p class="note" id="formMessage">Your request will be sent to the VISÉRA studio.</p>
 </form>
 </div>
 </div>
@@ -331,146 +360,281 @@ TELL US YOURS.
 
 <section class="follow">
 <div class="container">
-<div class="eyebrow">FOLLOW THE VISUAL ERA</div>
-<h2>ENTER OUR WORLD.</h2>
-<p class="note">A CONTINUOUS STUDY OF VISUAL CULTURE.</p>
+<div class="eyebrow">VISÉRA VISUAL ERA</div>
+<h2>Follow the Studio.</h2>
+<p class="note">A closer look into our creative universe.</p>
 <div class="socials">
-<a href="https://www.instagram.com/the.visera?bqrl=MXE0bm16aHdkbWR4Mw%3D%3D&utm_source=qr" target="_blank">INSTAGRAM ↗</a>
-<a href="https://www.tiktok.com/@the.visera" target="_blank">TIKTOK ↗</a>
+<a href="https://www.instagram.com/the.visera?bqrl=MXE0bm16aHdkbWR4Mw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+<a href="https://www.tiktok.com/@the.visera" target="_blank" rel="noopener noreferrer">TIKTOK ↗</a>
 <a href="mailto:visualeravsr@gmail.com">EMAIL ↗</a>
 </div>
 </div>
 </section>
 </main>
 
-<footer><div class="container footer">
-<strong>VISÉRA®</strong>
-<p>BAKU · WORLDWIDE / INDEPENDENT CREATIVE STUDIO</p>
+<footer>
+<div class="container footer">
+<div class="footer-logo">VISÉRA</div>
+<p>INDEPENDENT CREATIVE STUDIO · BAKU · WORLDWIDE</p>
 <p>© 2026 VISÉRA VISUAL ERA</p>
-</div></footer>
+</div>
+</footer>
 
-<div class="modal" id="modal">
+<div class="modal" id="serviceModal" onclick="closeModalOutside(event)">
 <div class="modal-box">
-<button class="close" onclick="closeModal()">×</button>
+<button class="modal-close" onclick="closeModal()">×</button>
 <div class="eyebrow">VISÉRA / SERVICE DETAILS</div>
-<h2 id="modalTitle"></h2>
-<p id="modalDesc"></p>
+<h2 id="modalTitle">Service</h2>
+<p id="modalDescription"></p>
 <p id="modalPrice"></p>
-<button class="btn" id="modalButton">REQUEST SERVICE ↗</button>
+<button class="btn" id="modalOrder">REQUEST THIS SERVICE ↗</button>
 </div>
 </div>
 
 <script>
 const categories=[
-["BRAND IDENTITY",["Logo Design","Brand Identity Development","Brand Guidelines","Brand Strategy & Positioning","Typography & Color Systems","Visual Identity Systems","Brand Stationery","Rebranding","Brand Moodboards","Brand Presentation"]],
-["GRAPHIC DESIGN",["Poster Design","Flyer Design","Brochure Design","Catalogue Design","Magazine Design","Editorial Layout","Book Cover Design","Business Card Design","Invitation Design","Infographic Design","Menu Design","Certificate Design","Presentation Design","Report Design"]],
-["ADVERTISING & CREATIVE CAMPAIGNS",["Advertising Concepts","Campaign Art Direction","Digital Advertising Creatives","Product Campaign Visuals","Fashion Campaign Concepts","Seasonal Campaigns","Launch Campaigns","Promotional Visuals","Creative Direction","Campaign Presentation"]],
-["DIGITAL DESIGN",["Website Design","Landing Page Design","UI Design","UX Design","Mobile App Interface Design","Website Visual Direction","Digital Banners","Email Design","Digital Presentations","Interactive Visual Concepts"]],
-["SOCIAL MEDIA DESIGN",["Instagram Post Design","Instagram Story Design","Carousel Design","Reels Covers","Highlight Covers","Social Media Templates","Profile Visual Identity","Content Visual Direction","Social Media Campaigns","TikTok Visuals"]],
-["PACKAGING & PRODUCT VISUALS",["Packaging Design","Label Design","Product Presentation","Product Advertising Visuals","Packaging Concepts","Product Mockup Design","Luxury Product Visuals"]],
-["ART DIRECTION & VISUAL CONCEPTS",["Art Direction","Creative Concept Development","Visual Storytelling","Moodboard Creation","Visual Research","Campaign Storyboards","Creative Presentations","Visual Communication"]],
-["PERSONAL & PROFESSIONAL DESIGN",["CV Design","Portfolio Design","Personal Branding","LinkedIn Banner Design","Professional Presentation","Personal Logo Design","Resume Layout","Personal Media Kit"]]
+{
+title:"BRAND IDENTITY",az:"BREND KİMLİYİ",tr:"MARKA KİMLİĞİ",
+description:"Visual identity and strategic brand expression.",
+services:[
+"Logo Design","Brand Identity Development","Brand Guidelines",
+"Brand Strategy & Positioning","Typography & Color Systems",
+"Visual Identity Systems","Brand Stationery","Rebranding",
+"Brand Moodboards","Brand Presentation"
+]
+},
+{
+title:"GRAPHIC DESIGN",az:"QRAFİK DİZAYN",tr:"GRAFİK TASARIM",
+description:"Visual communication and editorial design.",
+services:[
+"Poster Design","Flyer Design","Brochure Design","Catalogue Design",
+"Magazine Design","Editorial Layout","Book Cover Design",
+"Business Card Design","Invitation Design","Infographic Design",
+"Menu Design","Certificate Design","Presentation Design","Report Design"
+]
+},
+{
+title:"ADVERTISING & CREATIVE CAMPAIGNS",az:"REKLAM VƏ KREATİV KAMPANİYALAR",tr:"REKLAM VE KREATİF KAMPANYALAR",
+description:"Campaign concepts and visual art direction.",
+services:[
+"Advertising Concepts","Campaign Art Direction",
+"Digital Advertising Creatives","Product Campaign Visuals",
+"Fashion Campaign Concepts","Seasonal Campaigns",
+"Launch Campaigns","Promotional Visuals","Creative Direction",
+"Campaign Presentation"
+]
+},
+{
+title:"DIGITAL DESIGN",az:"RƏQƏMSAL DİZAYN",tr:"DİJİTAL TASARIM",
+description:"Digital interfaces and online visual experiences.",
+services:[
+"Website Design","Landing Page Design","UI Design","UX Design",
+"Mobile App Interface Design","Website Visual Direction",
+"Digital Banners","Email Design","Digital Presentations",
+"Interactive Visual Concepts"
+]
+},
+{
+title:"SOCIAL MEDIA DESIGN",az:"SOSİAL MEDIA DİZAYNI",tr:"SOSYAL MEDYA TASARIMI",
+description:"Consistent visual identities for digital platforms.",
+services:[
+"Instagram Post Design","Instagram Story Design","Carousel Design",
+"Reels Covers","Highlight Covers","Social Media Templates",
+"Profile Visual Identity","Content Visual Direction",
+"Social Media Campaigns","TikTok Visuals"
+]
+},
+{
+title:"PACKAGING & PRODUCT VISUALS",az:"QABLAŞDIRMA VƏ MƏHSUL VİZUALLARI",tr:"AMBALAJ VE ÜRÜN GÖRSELLERİ",
+description:"Visual packaging concepts and product presentation. No physical production or printing.",
+services:[
+"Packaging Design","Label Design","Product Presentation",
+"Product Advertising Visuals","Packaging Concepts",
+"Product Mockup Design","Luxury Product Visuals"
+]
+},
+{
+title:"ART DIRECTION & VISUAL CONCEPTS",az:"ART-DİREKSİYA VƏ VİZUAL KONSEPSİYALAR",tr:"SANAT YÖNETİMİ VE GÖRSEL KONSEPTLER",
+description:"Creative thinking, storytelling and visual direction.",
+services:[
+"Art Direction","Creative Concept Development","Visual Storytelling",
+"Moodboard Creation","Visual Research","Campaign Storyboards",
+"Creative Presentations","Visual Communication"
+]
+},
+{
+title:"PERSONAL & PROFESSIONAL DESIGN",az:"FƏRDİ VƏ PEŞƏKAR DİZAYN",tr:"KİŞİSEL VE PROFESYONEL TASARIM",
+description:"Personal identity and professional visual materials.",
+services:[
+"CV Design","Portfolio Design","Personal Branding",
+"LinkedIn Banner Design","Professional Presentation",
+"Personal Logo Design","Resume Layout","Personal Media Kit"
+]
+}
 ];
 
-const studentServices=[
-"Academic Presentation Design","University Project Design","Infographic Design","Academic Poster Design","CV Design","Portfolio Design","Research Report Layout","Educational Slides","Certificate Design","Student Club Social Media Design","Event Poster Design","Academic Cover Page Design"
+const students=[
+"Academic Presentation Design","University Project Design",
+"Infographic Design","Academic Poster Design","CV Design",
+"Portfolio Design","Research Report Layout","Educational Slides",
+"Certificate Design","Student Club Social Media Design",
+"Event Poster Design","Academic Cover Page Design"
 ];
 
-const prices={
-"Logo Design":50,"Brand Identity Development":150,"Brand Guidelines":80,
-"Brand Strategy & Positioning":120,"Typography & Color Systems":60,
-"Visual Identity Systems":150,"Brand Stationery":45,"Rebranding":180,
-"Brand Moodboards":35,"Brand Presentation":60,
-"Poster Design":35,"Flyer Design":30,"Brochure Design":55,"Catalogue Design":90,
-"Magazine Design":100,"Editorial Layout":65,"Book Cover Design":40,
-"Business Card Design":25,"Invitation Design":30,"Infographic Design":40,
-"Menu Design":35,"Certificate Design":25,"Presentation Design":45,"Report Design":50,
-"Advertising Concepts":80,"Campaign Art Direction":120,"Digital Advertising Creatives":50,
-"Product Campaign Visuals":80,"Fashion Campaign Concepts":120,"Seasonal Campaigns":100,
-"Launch Campaigns":100,"Promotional Visuals":45,"Creative Direction":100,
-"Campaign Presentation":65,"Website Design":250,"Landing Page Design":120,
-"UI Design":100,"UX Design":120,"Mobile App Interface Design":200,
-"Website Visual Direction":90,"Digital Banners":30,"Email Design":35,
-"Digital Presentations":45,"Interactive Visual Concepts":100,
-"Instagram Post Design":20,"Instagram Story Design":15,"Carousel Design":35,
-"Reels Covers":15,"Highlight Covers":20,"Social Media Templates":50,
-"Profile Visual Identity":60,"Content Visual Direction":80,
-"Social Media Campaigns":100,"TikTok Visuals":20,
-"Packaging Design":80,"Label Design":35,"Product Presentation":60,
-"Product Advertising Visuals":60,"Packaging Concepts":75,
-"Product Mockup Design":40,"Luxury Product Visuals":90,
-"Art Direction":100,"Creative Concept Development":100,"Visual Storytelling":80,
-"Moodboard Creation":35,"Visual Research":50,"Campaign Storyboards":80,
-"Creative Presentations":60,"Visual Communication":50,
-"CV Design":30,"Portfolio Design":60,"Personal Branding":100,
-"LinkedIn Banner Design":20,"Professional Presentation":45,
-"Personal Logo Design":45,"Resume Layout":30,"Personal Media Kit":45
+const packages=[
+{name:"BRAND ESSENTIALS",description:"The essential visual foundation of a brand.",items:"Logo · Typography · Colors · Guidelines",price:180},
+{name:"SOCIAL PRESENCE",description:"A consistent visual presence across social platforms.",items:"Posts · Stories · Templates",price:140},
+{name:"DIGITAL IDENTITY",description:"A refined digital visual identity for modern brands.",items:"Website Visuals · Banners · UI",price:250},
+{name:"CREATIVE CAMPAIGN",description:"A distinctive visual concept and campaign direction.",items:"Concept · Art Direction · Visuals",price:300}
+];
+
+const servicePrices={
+"Logo Design":50,
+"Brand Identity Development":150,
+"Brand Guidelines":80,
+"Brand Strategy & Positioning":120,
+"Typography & Color Systems":60,
+"Visual Identity Systems":150,
+"Brand Stationery":45,
+"Rebranding":180,
+"Brand Moodboards":35,
+"Brand Presentation":60,
+"Poster Design":35,
+"Flyer Design":30,
+"Brochure Design":55,
+"Catalogue Design":90,
+"Magazine Design":100,
+"Editorial Layout":65,
+"Book Cover Design":40,
+"Business Card Design":25,
+"Invitation Design":30,
+"Infographic Design":40,
+"Menu Design":35,
+"Certificate Design":25,
+"Presentation Design":45,
+"Report Design":50,
+"Advertising Concepts":80,
+"Campaign Art Direction":120,
+"Digital Advertising Creatives":50,
+"Product Campaign Visuals":80,
+"Fashion Campaign Concepts":120,
+"Seasonal Campaigns":100,
+"Launch Campaigns":100,
+"Promotional Visuals":45,
+"Creative Direction":100,
+"Campaign Presentation":65,
+"Website Design":250,
+"Landing Page Design":120,
+"UI Design":100,
+"UX Design":120,
+"Mobile App Interface Design":200,
+"Website Visual Direction":90,
+"Digital Banners":30,
+"Email Design":35,
+"Digital Presentations":45,
+"Interactive Visual Concepts":100,
+"Instagram Post Design":20,
+"Instagram Story Design":15,
+"Carousel Design":35,
+"Reels Covers":15,
+"Highlight Covers":20,
+"Social Media Templates":50,
+"Profile Visual Identity":60,
+"Content Visual Direction":80,
+"Social Media Campaigns":100,
+"TikTok Visuals":20,
+"Packaging Design":80,
+"Label Design":35,
+"Product Presentation":60,
+"Product Advertising Visuals":60,
+"Packaging Concepts":75,
+"Product Mockup Design":40,
+"Luxury Product Visuals":90,
+"Art Direction":100,
+"Creative Concept Development":100,
+"Visual Storytelling":80,
+"Moodboard Creation":35,
+"Visual Research":50,
+"Campaign Storyboards":80,
+"Creative Presentations":60,
+"Visual Communication":50,
+"CV Design":30,
+"Portfolio Design":60,
+"Personal Branding":100,
+"LinkedIn Banner Design":20,
+"Professional Presentation":45,
+"Personal Logo Design":45,
+"Resume Layout":30,
+"Personal Media Kit":45
 };
 
-const packageData=[
-{name:"BRAND ESSENTIALS",desc:"The beginning of a distinctive brand.",items:"Logo · Typography · Colors · Guidelines",price:180},
-{name:"SOCIAL PRESENCE",desc:"A consistent visual language for social platforms.",items:"Posts · Stories · Templates",price:140},
-{name:"DIGITAL IDENTITY",desc:"A digital presence with a clear visual direction.",items:"Website Visuals · Banners · UI",price:250},
-{name:"CREATIVE CAMPAIGN",desc:"A campaign concept with a distinctive visual world.",items:"Concept · Art Direction · Visuals",price:300}
-];
+let selectedCurrentService="";
+let currentLanguage="en";
+let currentCurrency="USD";
 
-let currency="USD",language="en";
+function money(amount){
+if(currentCurrency==="AZN")return "₼"+Math.round(amount*1.7);
+return "$"+amount;
+}
 
-function money(v){return currency==="AZN"?"₼"+Math.round(v*1.7):"$"+v}
-
-function renderServices(){
-const list=document.getElementById("serviceList");
-list.innerHTML="";
-categories.forEach((cat,i)=>{
-const article=document.createElement("article");
-article.className="category";
-const head=document.createElement("div");
-head.className="category-header";
-head.innerHTML=`<span class="number">0${i+1}</span><h3>${cat[0]}</h3><span class="symbol">+</span>`;
-head.onclick=()=>article.classList.toggle("active");
+function renderCategories(){
+const container=document.getElementById("serviceList");
+container.innerHTML="";
+categories.forEach((cat,index)=>{
+const div=document.createElement("div");
+div.className="category";
+const heading=document.createElement("div");
+heading.className="category-head";
+heading.innerHTML=`<span class="category-number">0${index+1}</span><h3>${cat[currentLanguage==="az"?"az":currentLanguage==="tr"?"tr":"title"]}</h3><span class="plus">+</span>`;
+heading.onclick=()=>div.classList.toggle("active");
 const content=document.createElement("div");
 content.className="category-content";
+const description=document.createElement("p");
+description.className="note";
+description.textContent=cat.description;
+description.style.marginBottom="18px";
+content.appendChild(description);
 const grid=document.createElement("div");
 grid.className="service-grid";
-cat[1].forEach(name=>{
-const row=document.createElement("div");
-row.className="service";
+cat.services.forEach(service=>{
+const item=document.createElement("div");
+item.className="service-item";
 const label=document.createElement("span");
-label.textContent=name;
+label.textContent=service;
 const btn=document.createElement("button");
-btn.textContent=money(prices[name]||50)+" ↗";
-btn.onclick=()=>showService(name);
-row.append(label,btn);
-grid.appendChild(row);
+btn.textContent=money(servicePrices[service]||50)+" · DETAILS ↗";
+btn.onclick=()=>showService(service);
+item.append(label,btn);
+grid.appendChild(item);
 });
 content.appendChild(grid);
-article.append(head,content);
-list.appendChild(article);
+div.append(heading,content);
+container.appendChild(div);
 });
 }
 
 function renderStudents(){
-document.getElementById("studentItems").innerHTML=studentServices.map(s=>`<span>${s}</span>`).join("");
+document.getElementById("studentServices").innerHTML=students.map(s=>`<span>${s}</span>`).join("");
 }
 
 function renderPackages(){
-document.getElementById("packageGrid").innerHTML=packageData.map((p,i)=>`
+document.getElementById("packageGrid").innerHTML=packages.map((p,i)=>`
 <article class="package">
-<small>0${i+1} / VISÉRA</small>
+<span class="package-index">0${i+1} / VISÉRA PACKAGE</span>
 <h3>${p.name}</h3>
-<p>${p.desc}<br><br>${p.items}</p>
-<strong>${money(p.price)}</strong>
-<button onclick="order('${p.name}')">SELECT PACKAGE ↗</button>
+<p>${p.description}<br><br>${p.items}</p>
+<div class="package-price">${money(p.price)}</div>
+<button onclick="openOrder('${p.name}')">SELECT PACKAGE ↗</button>
 </article>`).join("");
 }
 
-function renderSelect(){
-const select=document.getElementById("serviceSelect");
+function renderSelects(){
+const select=document.getElementById("selectedService");
 select.innerHTML='<option value="">Choose a service</option>';
 categories.forEach(cat=>{
 const group=document.createElement("optgroup");
-group.label=cat[0];
-cat[1].forEach(s=>{
+group.label=cat.title;
+cat.services.forEach(s=>{
 const option=document.createElement("option");
 option.value=s;
 option.textContent=s;
@@ -478,51 +642,61 @@ group.appendChild(option);
 });
 select.appendChild(group);
 });
-studentServices.forEach(s=>{
-const o=document.createElement("option");
-o.value=s;o.textContent="Student — "+s;
-select.appendChild(o);
+students.forEach(s=>{
+const option=document.createElement("option");
+option.value=s;
+option.textContent="Student — "+s;
+select.appendChild(option);
 });
 }
 
-function showService(name){
-document.getElementById("modalTitle").textContent=name;
-document.getElementById("modalDesc").textContent="A VISÉRA creative service developed around your project objectives, visual direction and audience.";
-document.getElementById("modalPrice").textContent="Starting from "+money(prices[name]||50)+". Final pricing depends on project scope.";
-document.getElementById("modal").classList.add("open");
-document.getElementById("modalButton").onclick=()=>{
-closeModal();order(name);
+function showService(service){
+selectedCurrentService=service;
+document.getElementById("modalTitle").textContent=service;
+document.getElementById("modalDescription").textContent="A VISÉRA creative service designed around your project's specific needs. Share your brief with our studio to receive a tailored proposal.";
+document.getElementById("modalPrice").textContent="Starting from "+money(servicePrices[service]||50)+" · Final quotation depends on scope.";
+document.getElementById("serviceModal").classList.add("open");
+document.getElementById("modalOrder").onclick=()=>{
+closeModal();
+openOrder(service);
 };
 }
-function closeModal(){document.getElementById("modal").classList.remove("open")}
-function order(value){
-const packageNames={
-"BRAND ESSENTIALS":"Brand Essentials",
-"SOCIAL PRESENCE":"Social Presence",
-"DIGITAL IDENTITY":"Digital Identity",
-"CREATIVE CAMPAIGN":"Creative Campaign"
-};
-const packageName=packageNames[value];
-if(packageName){
-document.getElementById("packageSelect").value=packageName;
+function closeModal(){document.getElementById("serviceModal").classList.remove("open")}
+function closeModalOutside(e){if(e.target.id==="serviceModal")closeModal()}
+function openOrder(value){
+document.getElementById("selectedService").value="";
+document.getElementById("selectedPackage").value="";
+if(packages.some(p=>p.name===value)){
+document.getElementById("selectedPackage").value=value.replace("BRAND ESSENTIALS","Brand Essentials").replace("SOCIAL PRESENCE","Social Presence").replace("DIGITAL IDENTITY","Digital Identity").replace("CREATIVE CAMPAIGN","Creative Campaign");
 }else{
-document.getElementById("serviceSelect").value=value;
+document.getElementById("selectedService").value=value;
 }
 document.getElementById("contact").scrollIntoView({behavior:"smooth"});
 }
+function toggleMenu(){document.getElementById("navlinks").classList.toggle("open")}
 
 document.getElementById("currency").addEventListener("change",e=>{
-currency=e.target.value;
-renderServices();renderPackages();
+currentCurrency=e.target.value;
+renderCategories();
+renderPackages();
 });
-document.getElementById("language").addEventListener("change",e=>{
-language=e.target.value;
-document.documentElement.lang=language;
+document.getElementById("lang").addEventListener("change",e=>{
+currentLanguage=e.target.value;
+renderCategories();
 });
-renderServices();
+
+document.getElementById("orderForm").addEventListener("submit",()=>{
+document.getElementById("formMessage").textContent="Submitting your request…";
+});
+
+document.querySelectorAll(".navlinks a").forEach(a=>{
+a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open"));
+});
+
+renderCategories();
 renderStudents();
 renderPackages();
-renderSelect();
+renderSelects();
 </script>
 </body>
 </html>
